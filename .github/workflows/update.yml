@@ -1,0 +1,40 @@
+name: Update doc ids
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: oven-sh/setup-bun@v2
+      - uses: tailscale/github-action@v4
+        with:
+          oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
+          oauth-secret: ${{ secrets.TS_OAUTH_SECRET }}
+          tags: tag:ci
+      - run: sudo tailscale set --exit-node="$EXIT_NODE"
+        env:
+          EXIT_NODE: ${{ secrets.EXIT_NODE }}
+      - run: bun extract.mjs > "$RUNNER_TEMP/body.md"
+      - uses: peter-evans/create-pull-request@v8
+        id: cpr
+        with:
+          branch: update-doc-ids
+          author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+          commit-message: 'chore: update doc ids'
+          title: 'chore: update doc ids'
+          body-path: ${{ runner.temp }}/body.md
+          delete-branch: true
+      - if: steps.cpr.outputs.pull-request-number
+        run: gh pr merge "$PR" --squash --delete-branch --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.cpr.outputs.pull-request-number }}

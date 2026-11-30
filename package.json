@@ -1,0 +1,10 @@
+{
+  "name": "meta-doc-id",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "extract": "bun extract.mjs",
+    "test": "bun test"
+  }
+}
