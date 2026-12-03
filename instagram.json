@@ -1,4 +1,12 @@
 {
+  "AccountDetailsDialogIsEligibleForFetaQuery": {
+    "doc_id": "9662092380534339",
+    "relay_providers": []
+  },
+  "AccountDetailsDialogQuery": {
+    "doc_id": "38153173737631244",
+    "relay_providers": []
+  },
   "CometAIHTSIGAccountSearchDataSourceQuery": {
     "doc_id": "25838254285872676",
     "relay_providers": []
@@ -19,6 +27,26 @@
     "doc_id": "29590138483911166",
     "relay_providers": []
   },
+  "FXAccountsCenterDataFromPartnersUserGrainAdditionalDetailsDialogQuery": {
+    "doc_id": "28239772215682106",
+    "relay_providers": []
+  },
+  "FXAccountsCenterDataFromPartnersUserGrainEducationDialogQuery": {
+    "doc_id": "29479203051681765",
+    "relay_providers": []
+  },
+  "FXAccountsCenterDataFromPartnersUserGrainEducationDialog_BwPContentQuery": {
+    "doc_id": "34795683866696763",
+    "relay_providers": []
+  },
+  "FXAccountsCenterDataFromPartnersUserGrainInfoYouConnectDialogQuery": {
+    "doc_id": "26748499284775056",
+    "relay_providers": []
+  },
+  "FXAccountsCenterDataFromPartnersUserGrainSeeExampleDialogQuery": {
+    "doc_id": "28450961551202482",
+    "relay_providers": []
+  },
   "FXAccountsCenterPasskeyCreationUpsellContentMutation": {
     "doc_id": "24740519175604716",
     "relay_providers": []
@@ -27,12 +55,28 @@
     "doc_id": "25643182182027168",
     "relay_providers": []
   },
+  "FXAccountsCenterPasswordStrengthDialogQuery": {
+    "doc_id": "26407680648857302",
+    "relay_providers": []
+  },
+  "FXAccountsCenterPreferredBusinessReconsentMomentFirstStepQuery": {
+    "doc_id": "26219377041038094",
+    "relay_providers": []
+  },
+  "FXAccountsCenterPreferredBusinessesRootQuery": {
+    "doc_id": "34434848816129708",
+    "relay_providers": []
+  },
   "FXAccountsCenterReviewLoginsDialogQuery": {
     "doc_id": "26261607346861174",
     "relay_providers": []
   },
   "FXAccountsCenterTwoFactorConfirmCodeDialogQuery": {
     "doc_id": "26277751381877270",
+    "relay_providers": []
+  },
+  "FXAccountsCenterTwoFactorOutroDialogQuery": {
+    "doc_id": "40818031931129633",
     "relay_providers": []
   },
   "FXAccountsCenterTwoFactorStartRootQuery": {
@@ -85,6 +129,10 @@
   },
   "FXReauthDialogQuery": {
     "doc_id": "28829609419998014",
+    "relay_providers": []
+  },
+  "FeedScrollBreakInterstitial_scrollBreakContentQuery": {
+    "doc_id": "29391507557117174",
     "relay_providers": []
   },
   "IGDAddParticipantNullStateListQuery": {
@@ -217,10 +265,6 @@
     "doc_id": "37638783522379473",
     "relay_providers": []
   },
-  "IGDInboxSearchNullStateQuery": {
-    "doc_id": "26933070283055509",
-    "relay_providers": []
-  },
   "IGDInboxTrayMobileQuery": {
     "doc_id": "27849395141410119",
     "relay_providers": []
@@ -264,6 +308,15 @@
       "IGDInitialMessagePageCount"
     ]
   },
+  "IGDMessageRequestLeftRailStandaloneQuery": {
+    "doc_id": "28242341392106738",
+    "relay_providers": [
+      "IGD30DayAgoTimestampMs",
+      "IGDMaxUnreadMessagesCount",
+      "IGDPinnedThreadsRenderEnabledGK",
+      "IGDThreadListActionsEnabledGK"
+    ]
+  },
   "IGDMessageTranslationStoreQuery": {
     "doc_id": "27167970989506587",
     "relay_providers": []
@@ -271,6 +324,14 @@
   "IGDOmniPickerNullStateListQuery": {
     "doc_id": "27657376130569675",
     "relay_providers": []
+  },
+  "IGDPartnershipInboxLeftRailStandaloneQuery": {
+    "doc_id": "39548988531415438",
+    "relay_providers": [
+      "IGDMaxUnreadMessagesCount",
+      "IGDPinnedThreadsRenderEnabledGK",
+      "IGDThreadListActionsEnabledGK"
+    ]
   },
   "IGDPartnershipInboxNullStateQuery": {
     "doc_id": "27712435565013280",
@@ -314,12 +375,7 @@
   },
   "IGDThreadDetailQuery": {
     "doc_id": "40139187875726817",
-    "relay_providers": [
-      "IGDEnableOffMsysChatThemesQE",
-      "IGDHideSeenWhenReadReceiptsOffGK",
-      "IGDInitialMessagePageCount",
-      "IGDSafetyNoticesWebEnabled"
-    ]
+    "relay_providers": []
   },
   "IGDThreadListHeaderAccountSwitcherOffMsysQuery": {
     "doc_id": "27105976072392132",
@@ -526,15 +582,15 @@
     "relay_providers": []
   },
   "PolarisAutoClipDriverQuery": {
-    "doc_id": "29589207304008390",
+    "doc_id": "27235860756111474",
     "relay_providers": []
   },
   "PolarisAutoClipDriverReframeMutation": {
-    "doc_id": "30069017419369101",
+    "doc_id": "29740217552268511",
     "relay_providers": []
   },
   "PolarisAutoClipDriverStartMutation": {
-    "doc_id": "29237282649226100",
+    "doc_id": "29275116852109931",
     "relay_providers": []
   },
   "PolarisAutomaticPreviewsDisabledContextProviderQuery": {
@@ -585,24 +641,24 @@
     "doc_id": "28203993215969928",
     "relay_providers": []
   },
-  "PolarisCASB976SupervisedCooldownBlockingDialogQuery": {
-    "doc_id": "27577977348562830",
-    "relay_providers": []
-  },
-  "PolarisCASB976TeenRequestConfirmationDialogQuery": {
-    "doc_id": "35795587590025408",
-    "relay_providers": []
-  },
-  "PolarisCASB976UnsupervisedTeenRequestLinkDialogQuery": {
-    "doc_id": "27473868768882316",
-    "relay_providers": []
-  },
   "PolarisCaaFetaSavePasswordModalGatedIsFetaQuery": {
     "doc_id": "39916668907932189",
     "relay_providers": []
   },
+  "PolarisChainingClipsRootQuery": {
+    "doc_id": "29035175272841523",
+    "relay_providers": []
+  },
+  "PolarisChannelLinkRootQuery": {
+    "doc_id": "28722697707355118",
+    "relay_providers": []
+  },
   "PolarisClearSearchHistoryButtonMutation": {
     "doc_id": "27164117649908518",
+    "relay_providers": []
+  },
+  "PolarisClipsDesktopCommentsPopoverQuery": {
+    "doc_id": "39609627958651343",
     "relay_providers": []
   },
   "PolarisClipsHomeNonProfiledQuery": {
@@ -623,14 +679,6 @@
       "PolarisThreadsStyleCommentsEnabled"
     ]
   },
-  "PolarisClipsTabDesktopContainerQuery": {
-    "doc_id": "29627061780222607",
-    "relay_providers": []
-  },
-  "PolarisClipsTabDesktopContainerSeedMediaQuery": {
-    "doc_id": "29472569909034290",
-    "relay_providers": []
-  },
   "PolarisClipsTabNonProfiledPaginationQuery": {
     "doc_id": "29304674925841012",
     "relay_providers": [
@@ -648,10 +696,6 @@
       "PolarisShortDramaEnabled",
       "PolarisThreadsStyleCommentsEnabled"
     ]
-  },
-  "PolarisClipsViewerContainerSeedMediaQuery": {
-    "doc_id": "29558425023795720",
-    "relay_providers": []
   },
   "PolarisCommentActionsDeleteMutation": {
     "doc_id": "28973546118903529",
@@ -707,6 +751,10 @@
   },
   "PolarisCreationModalGenAMAdSliderEligibilityStatusMutation": {
     "doc_id": "26991566403795404",
+    "relay_providers": []
+  },
+  "PolarisCreatorMarketplaceProfileBadgeQuery": {
+    "doc_id": "26587683580895608",
     "relay_providers": []
   },
   "PolarisDirectInboxMobileQuery": {
@@ -796,6 +844,10 @@
     "doc_id": "29685127434406711",
     "relay_providers": []
   },
+  "PolarisGAMEEnforcementDetailDialogQuery": {
+    "doc_id": "26954471520815318",
+    "relay_providers": []
+  },
   "PolarisGAMEWriteTimeBlockDialogQuery": {
     "doc_id": "35836071115991309",
     "relay_providers": []
@@ -806,6 +858,10 @@
   },
   "PolarisGranularCookieControlModalContentQuery": {
     "doc_id": "35814872208111382",
+    "relay_providers": []
+  },
+  "PolarisHashtagHeaderActionButtonsQuery": {
+    "doc_id": "35337906325853853",
     "relay_providers": []
   },
   "PolarisIG4WorkAccountSwitcherDialogQuery": {
@@ -820,6 +876,10 @@
       "PolarisShortDramaEnabled",
       "PolarisThreadsStyleCommentsEnabled"
     ]
+  },
+  "PolarisLOXMobileCommentsSheetQuery": {
+    "doc_id": "39412505921728124",
+    "relay_providers": []
   },
   "PolarisLikedByTextDaisyReduxQuery": {
     "doc_id": "27127520563593815",
@@ -895,6 +955,10 @@
     "doc_id": "27840486182295820",
     "relay_providers": []
   },
+  "PolarisLoggedOutDesktopWWWPostCommentsPaginationQuery": {
+    "doc_id": "29066632289630283",
+    "relay_providers": []
+  },
   "PolarisLoggedOutDesktopWWWPostRootContentQuery": {
     "doc_id": "28891146940585796",
     "relay_providers": []
@@ -919,8 +983,20 @@
     "doc_id": "27598155473139358",
     "relay_providers": []
   },
+  "PolarisLoggedOutPopularSearchPageQuery": {
+    "doc_id": "29276075812002952",
+    "relay_providers": []
+  },
   "PolarisLoggedOutProfileStoryHighlightsTrayContentPaginationQuery": {
     "doc_id": "28930089413242085",
+    "relay_providers": []
+  },
+  "PolarisLoggedOutUsertagsLoaderQuery": {
+    "doc_id": "26682057261478879",
+    "relay_providers": []
+  },
+  "PolarisLongformScrubberSpritesheetQuery": {
+    "doc_id": "27735375812801520",
     "relay_providers": []
   },
   "PolarisMediaOptionsMenuQuery": {
@@ -928,10 +1004,6 @@
     "relay_providers": [
       "PolarisDSA16EntrypointEnabled"
     ]
-  },
-  "PolarisMobileAllCommentsPageQuery": {
-    "doc_id": "28503036852729787",
-    "relay_providers": []
   },
   "PolarisMoreContextMenuIsFetaQuery": {
     "doc_id": "28296679556667493",
@@ -1013,10 +1085,6 @@
     "doc_id": "28211127251804123",
     "relay_providers": []
   },
-  "PolarisPostCommentsContainerQuery": {
-    "doc_id": "28967752479583802",
-    "relay_providers": []
-  },
   "PolarisPostFastOptionToggleCommentingDisableMutation": {
     "doc_id": "28364270056556055",
     "relay_providers": []
@@ -1090,6 +1158,10 @@
   },
   "PolarisProfileNavItemBadgeQuery": {
     "doc_id": "29153614944227977",
+    "relay_providers": []
+  },
+  "PolarisProfileNoteBubbleQuery": {
+    "doc_id": "38260824646898178",
     "relay_providers": []
   },
   "PolarisProfileOwnOptionsDialogQuery": {
@@ -1176,6 +1248,10 @@
     "doc_id": "29115677831365401",
     "relay_providers": []
   },
+  "PolarisSchoolPartnerProfileBadgeQuery": {
+    "doc_id": "28647748031575520",
+    "relay_providers": []
+  },
   "PolarisSearchBoxContainerQuery": {
     "doc_id": "28034859679513798",
     "relay_providers": []
@@ -1204,6 +1280,10 @@
     "doc_id": "28149208658052048",
     "relay_providers": []
   },
+  "PolarisSettingsDesktopContainerQuery": {
+    "doc_id": "28964761583166778",
+    "relay_providers": []
+  },
   "PolarisShareSheetV3NullStateQuery": {
     "doc_id": "36651079954537487",
     "relay_providers": []
@@ -1214,6 +1294,14 @@
   },
   "PolarisSharerInfoQuery": {
     "doc_id": "25573254952350625",
+    "relay_providers": []
+  },
+  "PolarisStandaloneDataFromPartnersRootQuery": {
+    "doc_id": "26174639115551603",
+    "relay_providers": []
+  },
+  "PolarisStandaloneDataFromPartnersRootValidateTokenQuery": {
+    "doc_id": "25933738672965566",
     "relay_providers": []
   },
   "PolarisStoriesV3ReelPageGalleryQuery": {
@@ -1296,6 +1384,62 @@
     "doc_id": "28194500470179954",
     "relay_providers": []
   },
+  "StandaloneDataFromPartnersAccountDetailsDialogIsEligibleForFetaInAdPreferencesQuery": {
+    "doc_id": "9763259853786837",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersAccountDetailsDialogQuery": {
+    "doc_id": "26822001897417063",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersAccountDetailsDialogValidateTokenQuery": {
+    "doc_id": "25125005530515670",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersUserGrainAdditionalDetailsDialogQuery": {
+    "doc_id": "27740981945488771",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersUserGrainAdditionalDetailsDialogValidateTokenQuery": {
+    "doc_id": "25436580399315103",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersUserGrainEducationDialogBwPQuery": {
+    "doc_id": "24251206611148466",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersUserGrainEducationDialogQuery": {
+    "doc_id": "24465212309843937",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersUserGrainEducationDialogValidateTokenQuery": {
+    "doc_id": "25404737972467950",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersUserGrainInfoYouConnectDialogQuery": {
+    "doc_id": "25893059473706856",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersUserGrainInfoYouConnectDialogValidateTokenQuery": {
+    "doc_id": "26334587572870670",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersUserGrainSeeExampleDialogQuery": {
+    "doc_id": "26081929004823605",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersUserGrainSeeExampleDialogValidateTokenQuery": {
+    "doc_id": "26285389114488679",
+    "relay_providers": []
+  },
+  "StandalonePreferredBusinessBwPReconsentMomentFirstStepContentQuery": {
+    "doc_id": "9286550394782178",
+    "relay_providers": []
+  },
+  "StandalonePreferredBusinessBwPReconsentMomentFirstStepValidateTokenQuery": {
+    "doc_id": "25077567091944600",
+    "relay_providers": []
+  },
   "WmiIgdFetchIrisSeqIdQuery": {
     "doc_id": "35494337640180129",
     "relay_providers": []
@@ -1352,12 +1496,20 @@
     "doc_id": "28266529249655346",
     "relay_providers": []
   },
+  "useFXSettingsRecordUserNoLongerEligiblePastReconciliationNoticeMutation": {
+    "doc_id": "23912199215030651",
+    "relay_providers": []
+  },
   "useFXSettingsSendPasswordResetLinkForViewerMutation": {
     "doc_id": "23901062569500160",
     "relay_providers": []
   },
   "useFXSettingsSendPasswordResetLinkMutation": {
     "doc_id": "9818182581575430",
+    "relay_providers": []
+  },
+  "useFXSettingsUpdate3PDOptOutStatusMutation": {
+    "doc_id": "23881487154789522",
     "relay_providers": []
   },
   "useFXVerifyReauthQuery": {
@@ -1398,9 +1550,7 @@
   },
   "useIGDSystemFolderUnreadThreadCountQuery": {
     "doc_id": "28687343074241941",
-    "relay_providers": [
-      "IGDMetaAIThreadingEnabledGK"
-    ]
+    "relay_providers": []
   },
   "useIGDirectAcceptMessageRequestMutation": {
     "doc_id": "36571001125823973",
@@ -1442,12 +1592,12 @@
     "doc_id": "35050066734641112",
     "relay_providers": []
   },
-  "usePolarisCASB976CreateParentalApprovalRequestMutation": {
-    "doc_id": "26380328171662765",
-    "relay_providers": []
-  },
   "usePolarisCommentCreateMutation": {
     "doc_id": "39617891021192323",
+    "relay_providers": []
+  },
+  "usePolarisCommentLikeMutation": {
+    "doc_id": "25746541371686622",
     "relay_providers": []
   },
   "usePolarisCommentPinActionsPinMutation": {
@@ -1458,8 +1608,8 @@
     "doc_id": "29081037734864589",
     "relay_providers": []
   },
-  "usePolarisCommentSubmitMutation": {
-    "doc_id": "30184188691181526",
+  "usePolarisCommentUnlikeMutation": {
+    "doc_id": "26466515576331833",
     "relay_providers": []
   },
   "usePolarisCoppaEnforcementStatusViewerQuery": {
@@ -1472,6 +1622,10 @@
   },
   "usePolarisCreationLongFormLinkedReelTimestampEditMutation": {
     "doc_id": "29601634156095587",
+    "relay_providers": []
+  },
+  "usePolarisDeleteInboxTrayItemSubmitMutation": {
+    "doc_id": "28419182984337833",
     "relay_providers": []
   },
   "usePolarisDeleteMediaRepostMutation": {
@@ -1502,6 +1656,10 @@
     "doc_id": "28863286000008810",
     "relay_providers": []
   },
+  "usePolarisInboxTrayItemReplySubmitMutation": {
+    "doc_id": "35074735242169926",
+    "relay_providers": []
+  },
   "usePolarisLikeMediaXIGLikeMutation": {
     "doc_id": "27182485238052618",
     "relay_providers": []
@@ -1527,7 +1685,7 @@
     "relay_providers": []
   },
   "usePolarisLongFormAutoClipGeneratingJobQuery": {
-    "doc_id": "28911556831799697",
+    "doc_id": "40347170588263506",
     "relay_providers": []
   },
   "usePolarisLongFormCreationEligibilityQuery": {
@@ -1648,6 +1806,10 @@
   },
   "usePolarisVoiceTranslationLanguagesQuery": {
     "doc_id": "36981264364850927",
+    "relay_providers": []
+  },
+  "useStandaloneUpdate3PDOptOutStatusMutation": {
+    "doc_id": "24029566523335321",
     "relay_providers": []
   }
 }
