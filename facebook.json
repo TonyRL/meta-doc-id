@@ -3920,6 +3920,18 @@
     "doc_id": "29258795150436424",
     "relay_providers": []
   },
+  "SavedResponsesUtilsAutomatedCheckoutQuery": {
+    "doc_id": "30491226550476310",
+    "relay_providers": []
+  },
+  "SavedResponsesUtilsSavedResponseQuery": {
+    "doc_id": "9827215587370781",
+    "relay_providers": []
+  },
+  "SavedResponsesUtilsTokenQuery": {
+    "doc_id": "9769396796500893",
+    "relay_providers": []
+  },
   "ScaledChatOptOutAndEndChatMutation": {
     "doc_id": "29746995494916388",
     "relay_providers": []
@@ -4708,12 +4720,36 @@
     "doc_id": "27424524963870424",
     "relay_providers": []
   },
+  "useEventCometAdminRemoveGuestMutation": {
+    "doc_id": "36118502241130818",
+    "relay_providers": []
+  },
   "useEventCometCohostMutation": {
     "doc_id": "29650618354549765",
     "relay_providers": []
   },
   "useEventCometDeleteMutation": {
     "doc_id": "28037817465841827",
+    "relay_providers": []
+  },
+  "useEventCometGuestlistDetailsListEmailMembersPaginationQuery": {
+    "doc_id": "9582769611849487",
+    "relay_providers": []
+  },
+  "useEventCometGuestlistDetailsListFriendsUsersPaginationQuery": {
+    "doc_id": "30019020581046386",
+    "relay_providers": []
+  },
+  "useEventCometGuestlistDetailsListIGUsersPaginationQuery": {
+    "doc_id": "29558979717082760",
+    "relay_providers": []
+  },
+  "useEventCometGuestlistDetailsListOthersUsersPaginationQuery": {
+    "doc_id": "9997504537006565",
+    "relay_providers": []
+  },
+  "useEventCometGuestlistDetailsListSMSMembersPaginationQuery": {
+    "doc_id": "29692659333715390",
     "relay_providers": []
   },
   "useEventCometHandleChangeActorMutation": {
@@ -5322,6 +5358,10 @@
   },
   "useRainbowNativeSurveyDialogPlatformIntegrationPointQuery": {
     "doc_id": "29547944548227143",
+    "relay_providers": []
+  },
+  "useRedblockReporterMutation": {
+    "doc_id": "23863838296579425",
     "relay_providers": []
   },
   "useRollcallContributionsXMAActionHandlerQuery": {
