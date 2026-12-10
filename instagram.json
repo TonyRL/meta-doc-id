@@ -125,12 +125,8 @@
     "doc_id": "28692070017142595",
     "relay_providers": []
   },
-  "IGDBlockUserDialogSupervisionInfoQuery": {
-    "doc_id": "26045643381801180",
-    "relay_providers": []
-  },
   "IGDChatTabRootOffMsysQuery": {
-    "doc_id": "29673124098995460",
+    "doc_id": "28747500798263066",
     "relay_providers": [
       "IGDEnableOffMsysChatThemesQE",
       "IGDHideSeenWhenReadReceiptsOffGK",
@@ -162,7 +158,7 @@
     "relay_providers": []
   },
   "IGDCreateOptimisticSlideThreadUpdateQuery": {
-    "doc_id": "29683957787924726",
+    "doc_id": "41671403525792103",
     "relay_providers": [
       "IGDEnableOffMsysChatThemesQE",
       "IGDHideSeenWhenReadReceiptsOffGK",
@@ -347,17 +343,17 @@
     "relay_providers": []
   },
   "IGDSlideDeltaProcessorQuery": {
-    "doc_id": "29373921185607831",
+    "doc_id": "29424980597159164",
     "relay_providers": [
       "IGDStoryReplyGroupingEnabled"
     ]
   },
   "IGDSlideNonPersistedPayloadIGDirectThreadThemeUpdateHandlerUpdateQuery": {
-    "doc_id": "29515427534778318",
+    "doc_id": "40398770389770681",
     "relay_providers": []
   },
   "IGDThreadDetailQuery": {
-    "doc_id": "29318738197775032",
+    "doc_id": "29293392310330710",
     "relay_providers": []
   },
   "IGDThreadListHeaderAccountSwitcherOffMsysQuery": {
@@ -585,11 +581,11 @@
     "relay_providers": []
   },
   "PolarisBoostAdPreviewCSAPScreenQuery": {
-    "doc_id": "39352222384392932",
+    "doc_id": "40964496129816071",
     "relay_providers": []
   },
   "PolarisBoostAdPreviewScreenQuery": {
-    "doc_id": "29007106555539751",
+    "doc_id": "28405812532431052",
     "relay_providers": []
   },
   "PolarisBoostCanSkipPro2ProQuery": {
@@ -629,7 +625,7 @@
     "relay_providers": []
   },
   "PolarisChainingClipsRootQuery": {
-    "doc_id": "40651952351116773",
+    "doc_id": "40602448742734090",
     "relay_providers": []
   },
   "PolarisChannelLinkRootQuery": {
@@ -645,8 +641,9 @@
     "relay_providers": []
   },
   "PolarisClipsHomeNonProfiledQuery": {
-    "doc_id": "29549650044694388",
+    "doc_id": "30227508470184306",
     "relay_providers": [
+      "PolarisLinksInMediaEnabled",
       "PolarisProductTagIndicatorEnabled",
       "PolarisReelsRecoDebugOverlayEnabled",
       "PolarisShortDramaEnabled",
@@ -654,8 +651,9 @@
     ]
   },
   "PolarisClipsHomeRootQuery": {
-    "doc_id": "29001777459523015",
+    "doc_id": "30141411642117599",
     "relay_providers": [
+      "PolarisLinksInMediaEnabled",
       "PolarisProductTagIndicatorEnabled",
       "PolarisReelsRecoDebugOverlayEnabled",
       "PolarisShortDramaEnabled",
@@ -663,8 +661,9 @@
     ]
   },
   "PolarisClipsTabNonProfiledPaginationQuery": {
-    "doc_id": "28991174307245308",
+    "doc_id": "29371134642515353",
     "relay_providers": [
+      "PolarisLinksInMediaEnabled",
       "PolarisProductTagIndicatorEnabled",
       "PolarisReelsRecoDebugOverlayEnabled",
       "PolarisShortDramaEnabled",
@@ -672,8 +671,9 @@
     ]
   },
   "PolarisClipsTabRootPaginationQuery": {
-    "doc_id": "29633519916309317",
+    "doc_id": "28847797918230734",
     "relay_providers": [
+      "PolarisLinksInMediaEnabled",
       "PolarisProductTagIndicatorEnabled",
       "PolarisReelsRecoDebugOverlayEnabled",
       "PolarisShortDramaEnabled",
@@ -794,7 +794,7 @@
     "relay_providers": []
   },
   "PolarisFeedRootPaginationCachedQuery_subscribe": {
-    "doc_id": "29354183750869380",
+    "doc_id": "29032491969766346",
     "relay_providers": [
       "PolarisAdDebugToolEnabled",
       "PolarisDSA16EntrypointEnabled",
@@ -808,7 +808,7 @@
     ]
   },
   "PolarisFeedTimelineRootV2Query": {
-    "doc_id": "29382879174694617",
+    "doc_id": "29279287051763498",
     "relay_providers": [
       "PolarisAdDebugToolEnabled",
       "PolarisDSA16EntrypointEnabled",
@@ -854,8 +854,9 @@
     "relay_providers": []
   },
   "PolarisImmersiveDirectThreadChainQuery": {
-    "doc_id": "40604740439170303",
+    "doc_id": "28380054295004642",
     "relay_providers": [
+      "PolarisLinksInMediaEnabled",
       "PolarisProductTagIndicatorEnabled",
       "PolarisReelsRecoDebugOverlayEnabled",
       "PolarisShortDramaEnabled",
@@ -1023,7 +1024,7 @@
     "relay_providers": []
   },
   "PolarisOwnerToTimelineMediaLoggedOutQuery": {
-    "doc_id": "29688406797455363",
+    "doc_id": "29418770094481428",
     "relay_providers": [
       "PolarisLinksInMediaEnabled",
       "PolarisProductTagIndicatorEnabled",
@@ -1032,7 +1033,7 @@
     ]
   },
   "PolarisOwnerToTimelineMediaLoggedOutQuery_connection": {
-    "doc_id": "40522502524031454",
+    "doc_id": "29595610566759615",
     "relay_providers": [
       "PolarisLinksInMediaEnabled",
       "PolarisProductTagIndicatorEnabled",
@@ -1141,7 +1142,7 @@
     "relay_providers": []
   },
   "PolarisPostRootQuery": {
-    "doc_id": "30100713172854205",
+    "doc_id": "40480806578229522",
     "relay_providers": [
       "PolarisAdDebugToolEnabled",
       "PolarisDSA16EntrypointEnabled",
@@ -1173,7 +1174,7 @@
     "relay_providers": []
   },
   "PolarisProfilePageContentQuery": {
-    "doc_id": "29367295022924226",
+    "doc_id": "29640223342312053",
     "relay_providers": [
       "PolarisCASB976ProfileEnabled",
       "PolarisCannesGuardianExperienceEnabled",
@@ -1186,7 +1187,7 @@
     ]
   },
   "PolarisProfilePostsQuery": {
-    "doc_id": "29712745878358446",
+    "doc_id": "30256722173933552",
     "relay_providers": [
       "PolarisLinksInMediaEnabled",
       "PolarisMultiCaptionCarouselEnabled",
@@ -1198,7 +1199,7 @@
     ]
   },
   "PolarisProfilePostsTabContentQuery_connection": {
-    "doc_id": "29575281765459701",
+    "doc_id": "29992045333816371",
     "relay_providers": [
       "PolarisLinksInMediaEnabled",
       "PolarisLinksInMediaEnabled",
@@ -1217,7 +1218,7 @@
     "relay_providers": []
   },
   "PolarisProfileStoryHighlightsTrayContentQuery": {
-    "doc_id": "26970053832668570",
+    "doc_id": "29801247896135976",
     "relay_providers": []
   },
   "PolarisProfileSuggestedUsersWithLazyQueryQuery": {
@@ -1305,7 +1306,7 @@
     "relay_providers": []
   },
   "PolarisStandaloneDataFromPartnersRootQuery": {
-    "doc_id": "26174639115551603",
+    "doc_id": "29288232980847140",
     "relay_providers": []
   },
   "PolarisStandaloneDataFromPartnersRootValidateTokenQuery": {
