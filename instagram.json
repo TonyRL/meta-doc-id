@@ -19,6 +19,14 @@
     "doc_id": "29590138483911166",
     "relay_providers": []
   },
+  "FXAccountsCenterDataFromPartnersUserGrainConciseVersionChoiceDialogBwPQuery": {
+    "doc_id": "26030459509981008",
+    "relay_providers": []
+  },
+  "FXAccountsCenterDataFromPartnersUserGrainConciseVersionChoiceDialogQuery": {
+    "doc_id": "29630191236620786",
+    "relay_providers": []
+  },
   "FXAccountsCenterPasskeyCreationUpsellContentMutation": {
     "doc_id": "24740519175604716",
     "relay_providers": []
@@ -954,7 +962,7 @@
     "relay_providers": []
   },
   "PolarisLoggedOutDesktopWWWPostRootContentQuery": {
-    "doc_id": "29859733656967441",
+    "doc_id": "29549850468007988",
     "relay_providers": []
   },
   "PolarisLoggedOutDesktopWWWProfilePostsTabContentQuery": {
@@ -1409,6 +1417,18 @@
     "doc_id": "28194500470179954",
     "relay_providers": []
   },
+  "StandaloneDataFromPartnersUserGrainChoiceDialogBwPQuery": {
+    "doc_id": "24441850978736561",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersUserGrainChoiceDialogQuery": {
+    "doc_id": "29528106476847720",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersUserGrainChoiceDialogValidateTokenQuery": {
+    "doc_id": "32704433449204424",
+    "relay_providers": []
+  },
   "WmiIgdFetchIrisSeqIdQuery": {
     "doc_id": "35494337640180129",
     "relay_providers": []
@@ -1669,6 +1689,14 @@
     "doc_id": "28735296319489844",
     "relay_providers": []
   },
+  "usePolarisMutePostsMutation": {
+    "doc_id": "36105467102431300",
+    "relay_providers": []
+  },
+  "usePolarisMuteStoryMutation": {
+    "doc_id": "27469196189379050",
+    "relay_providers": []
+  },
   "usePolarisOIDCAuthorizeMutationsConsentToOIDCAuthMutation": {
     "doc_id": "26718280264504166",
     "relay_providers": []
@@ -1717,6 +1745,10 @@
     "doc_id": "28099430583081841",
     "relay_providers": []
   },
+  "usePolarisSetBestiesMutation": {
+    "doc_id": "27495272076736910",
+    "relay_providers": []
+  },
   "usePolarisSetWebStickyLaneMutation": {
     "doc_id": "28191704993837741",
     "relay_providers": []
@@ -1745,8 +1777,20 @@
     "doc_id": "27789106940691111",
     "relay_providers": []
   },
+  "usePolarisUnmutePostsMutation": {
+    "doc_id": "26763085236678376",
+    "relay_providers": []
+  },
+  "usePolarisUnmuteStoryMutation": {
+    "doc_id": "27418767487792418",
+    "relay_providers": []
+  },
   "usePolarisUnrestrictMutation": {
     "doc_id": "29705856365707053",
+    "relay_providers": []
+  },
+  "usePolarisUpdateFeedFavoritesMutation": {
+    "doc_id": "27833939016209017",
     "relay_providers": []
   },
   "usePolarisUpdateFeedFavoritesUpdatableFavoriteMutation": {
@@ -1767,6 +1811,10 @@
   },
   "usePolarisVoiceTranslationLanguagesQuery": {
     "doc_id": "36981264364850927",
+    "relay_providers": []
+  },
+  "useStandaloneDataFromPartnersViewerFBIDQuery": {
+    "doc_id": "24494317396823576",
     "relay_providers": []
   }
 }
