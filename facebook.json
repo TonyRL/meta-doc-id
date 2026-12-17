@@ -19,6 +19,14 @@
     "doc_id": "29229217546686510",
     "relay_providers": []
   },
+  "AdCenterAdvertisingSummaryDetailsUMAPIQuery": {
+    "doc_id": "30021532374113259",
+    "relay_providers": []
+  },
+  "AdCenterAdvertisingSummaryInsightsCardsUMAPIQuery": {
+    "doc_id": "29294272143575915",
+    "relay_providers": []
+  },
   "AdCenterDefaultMetricsModalQuery": {
     "doc_id": "29216710301288638",
     "relay_providers": []
@@ -35,9 +43,20 @@
     "doc_id": "28315221711411108",
     "relay_providers": []
   },
+  "AdCenterTwoColumnAdvertisingSummaryQuery": {
+    "doc_id": "29123490430594066",
+    "relay_providers": []
+  },
   "AdCenterUnifiedTwoColumnOverviewCardSectionQuery": {
     "doc_id": "29160321993650231",
-    "relay_providers": []
+    "relay_providers": [
+      "BusinessCometMAIBAAnalyzeAdFields",
+      "IsSiteBizWeb",
+      "LWIAdCenterPerfFix2Enabled",
+      "LWICometIGUserIdDoubleWriteEnabled",
+      "LWIFBAdCenterOptimizationEnabled",
+      "ShouldFetchMAIBALWIBoostDraftFields"
+    ]
   },
   "AdCenterWelcomeCardSectionQuery_SetXoutWelcomeCardMutation": {
     "doc_id": "29471908492424062",
@@ -61,6 +80,10 @@
   },
   "AddAssetDirectUsersToBusinessMutation": {
     "doc_id": "25784646561139750",
+    "relay_providers": []
+  },
+  "AdsCouponCometAdCenterBundleOfferCardQuery": {
+    "doc_id": "9716401725122945",
     "relay_providers": []
   },
   "AffiliatePartnershipsOnboardingDialogQuery": {
@@ -88,11 +111,11 @@
     "relay_providers": []
   },
   "BillingAwareOnboardingModalitySelectLandingScreenQuery": {
-    "doc_id": "28410989988574523",
+    "doc_id": "29279997348336662",
     "relay_providers": []
   },
   "BillingAwareOnboardingPMLandingScreenQuery": {
-    "doc_id": "29486998567579100",
+    "doc_id": "30333271229612746",
     "relay_providers": []
   },
   "BillingContextFactoryQuery": {
@@ -100,15 +123,15 @@
     "relay_providers": []
   },
   "BillingCountryCurrencyScreenQuery": {
-    "doc_id": "40697232149868024",
+    "doc_id": "28631150089893252",
     "relay_providers": []
   },
   "BillingPayNowLandingScreenQuery": {
-    "doc_id": "28721644437517794",
+    "doc_id": "29065453606462029",
     "relay_providers": []
   },
   "BillingWizardLandingScreenQuery": {
-    "doc_id": "29410480408607815",
+    "doc_id": "30803037265950633",
     "relay_providers": []
   },
   "BizKitAdCenterCustomMetricModalQuery": {
@@ -183,6 +206,10 @@
     "doc_id": "24141748335409266",
     "relay_providers": []
   },
+  "CIPWebHelpFacebookSignInMutation": {
+    "doc_id": "30139829692268432",
+    "relay_providers": []
+  },
   "CSChatSupportUserDeleteMessageMutation": {
     "doc_id": "24822855870696793",
     "relay_providers": []
@@ -208,7 +235,7 @@
     "relay_providers": []
   },
   "CSExperienceStateQuery": {
-    "doc_id": "27212456415088294",
+    "doc_id": "29136032092705117",
     "relay_providers": []
   },
   "CSLiveChatEffectivenessLoggerMutation": {
@@ -240,7 +267,7 @@
     "relay_providers": []
   },
   "CometAIHTSA2UIXFACPopupContentQuery": {
-    "doc_id": "40763127583334273",
+    "doc_id": "40638195819160831",
     "relay_providers": []
   },
   "CometAIHTSChatAccountsCenterAISummaryRootQuery": {
@@ -380,7 +407,7 @@
     "relay_providers": []
   },
   "CometEditFeedComposerDialogQuery": {
-    "doc_id": "29696326073296495",
+    "doc_id": "29839103239018067",
     "relay_providers": []
   },
   "CometEmojiDataSourceQuery": {
@@ -388,7 +415,7 @@
     "relay_providers": []
   },
   "CometFBPayECPBaseComponentDataQuery": {
-    "doc_id": "40524887497155607",
+    "doc_id": "29540231798959265",
     "relay_providers": []
   },
   "CometFRXProfileSelectionDataSourceQuery": {
@@ -427,7 +454,7 @@
     "relay_providers": []
   },
   "CometFeedStoryMenuQuery": {
-    "doc_id": "29309532975339789",
+    "doc_id": "30020662337538787",
     "relay_providers": [
       "CometFeedStoryCopyLinkMenuItem_isLinkSharingEnabled"
     ]
@@ -445,7 +472,7 @@
     "relay_providers": []
   },
   "CometGamingLeftRailContainerQuery": {
-    "doc_id": "26408159282119445",
+    "doc_id": "29271178329241596",
     "relay_providers": []
   },
   "CometGamingVideoLiveViewerCountFetcherQuery": {
@@ -489,7 +516,7 @@
     "relay_providers": []
   },
   "CometGroupDiscussionRootSuccessQuery": {
-    "doc_id": "41110180888627372",
+    "doc_id": "29988320497431765",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -591,7 +618,7 @@
     "relay_providers": []
   },
   "CometLocalFeedUnitQuery": {
-    "doc_id": "29580033755023814",
+    "doc_id": "29922879774015043",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -727,7 +754,7 @@
     "relay_providers": []
   },
   "CometMediaViewerPhotoAddTagsActionMutation": {
-    "doc_id": "29722455747374540",
+    "doc_id": "29342441692105447",
     "relay_providers": [
       "CometFeedStoryCopyLinkMenuItem_isLinkSharingEnabled",
       "GHLShouldChangeSponsoredDataFieldName",
@@ -736,7 +763,7 @@
     ]
   },
   "CometMediaViewerPhotoDeleteTagsActionMutation": {
-    "doc_id": "29468481869513223",
+    "doc_id": "29014036791631345",
     "relay_providers": [
       "CometFeedStoryCopyLinkMenuItem_isLinkSharingEnabled",
       "GHLShouldChangeSponsoredDataFieldName",
@@ -745,7 +772,7 @@
     ]
   },
   "CometMediaViewerVideoActionsDeleteViewerTagMutation": {
-    "doc_id": "40996940703252570",
+    "doc_id": "29863467936622670",
     "relay_providers": [
       "CometFeedStoryCopyLinkMenuItem_isLinkSharingEnabled",
       "GHLShouldChangeSponsoredDataFieldName",
@@ -806,7 +833,7 @@
     "relay_providers": []
   },
   "CometPhotoPermalinkRootQuery": {
-    "doc_id": "28727070740300562",
+    "doc_id": "30223685083891326",
     "relay_providers": []
   },
   "CometPhotoRootContentQuery": {
@@ -826,11 +853,11 @@
     "relay_providers": []
   },
   "CometPollVoterDialogContentRefetchQuery": {
-    "doc_id": "28934075336178985",
+    "doc_id": "29860446746929151",
     "relay_providers": []
   },
   "CometPollVoterDialogQuery": {
-    "doc_id": "28733396369591712",
+    "doc_id": "40627843173530053",
     "relay_providers": []
   },
   "CometPrivacySelectorPickerContainerQuery": {
@@ -842,7 +869,7 @@
     "relay_providers": []
   },
   "CometProfessionalDashboardPostPreviewDialogQuery": {
-    "doc_id": "30219902777601235",
+    "doc_id": "27693872953643945",
     "relay_providers": []
   },
   "CometProfileAdCenterRootContentQuery": {
@@ -858,7 +885,7 @@
     ]
   },
   "CometProfileListDialogQuery": {
-    "doc_id": "28548921034798034",
+    "doc_id": "28932995599713552",
     "relay_providers": []
   },
   "CometProfilePlusCreatePreferredInteractionDialogQuery": {
@@ -882,7 +909,7 @@
     "relay_providers": []
   },
   "CometProfilePlusSetCustomCTAMutation": {
-    "doc_id": "29529095050042940",
+    "doc_id": "29740440088947511",
     "relay_providers": []
   },
   "CometProfileSwitcherDialogEntrypointWrapperQuery": {
@@ -902,7 +929,7 @@
     "relay_providers": []
   },
   "CometResharesDialogQuery": {
-    "doc_id": "29479048795079884",
+    "doc_id": "29931206793151299",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -931,7 +958,7 @@
     ]
   },
   "CometResharesFeedPaginationQuery": {
-    "doc_id": "41334834806107463",
+    "doc_id": "29807368232190303",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -988,7 +1015,7 @@
     "relay_providers": []
   },
   "CometSinglePostDialogContentQuery": {
-    "doc_id": "29400666122920391",
+    "doc_id": "30783150521273656",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -1036,11 +1063,11 @@
     "relay_providers": []
   },
   "CometStoryAggregatedUsersSuffixDialogQuery": {
-    "doc_id": "28159375337058175",
+    "doc_id": "29727679666849101",
     "relay_providers": []
   },
   "CometStoryAggregatedUsersTitleDialogQuery": {
-    "doc_id": "27500536309619157",
+    "doc_id": "29548254294783368",
     "relay_providers": []
   },
   "CometStreamingReactionsSubscription": {
@@ -1048,7 +1075,7 @@
     "relay_providers": []
   },
   "CometSuperPollVoterDialogContentRefetchQuery": {
-    "doc_id": "28515799864705729",
+    "doc_id": "40925766320372239",
     "relay_providers": []
   },
   "CometTS2BitArrayLoggerMutation": {
@@ -1107,15 +1134,15 @@
     "relay_providers": []
   },
   "CometUFIReactionsDialogQuery": {
-    "doc_id": "28949165141359436",
+    "doc_id": "40744467588533476",
     "relay_providers": []
   },
   "CometUFIReactionsDialogTabContentRefetchQuery": {
-    "doc_id": "29771866012403077",
+    "doc_id": "29941784788840948",
     "relay_providers": []
   },
   "CometUFIReactionsDialogTabImportantContentRefetchQuery": {
-    "doc_id": "29142955115334275",
+    "doc_id": "40594399240207443",
     "relay_providers": []
   },
   "CometUFIShareActionLinkMenuQuery": {
@@ -1127,11 +1154,11 @@
     "relay_providers": []
   },
   "CometUFIVoteCountDialogQuery": {
-    "doc_id": "29233318012937543",
+    "doc_id": "29808031202170189",
     "relay_providers": []
   },
   "CometUnifiedShareSheetDialogQuery": {
-    "doc_id": "29441995735465501",
+    "doc_id": "29597837823172222",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometImmersivePhotoCanUserDisable3DMotion",
@@ -1160,11 +1187,11 @@
     "relay_providers": []
   },
   "CometUserFollowMutation": {
-    "doc_id": "29491844957115474",
+    "doc_id": "30118470977749795",
     "relay_providers": []
   },
   "CometUserUnfollowMutation": {
-    "doc_id": "29815870711378859",
+    "doc_id": "29332236666472881",
     "relay_providers": []
   },
   "CometVerificationHubDialogQuery": {
@@ -1184,7 +1211,7 @@
     "relay_providers": []
   },
   "CometVideoHomeFeedSectionPaginationQuery": {
-    "doc_id": "29280963288261667",
+    "doc_id": "29468134946176887",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometUFIShareActionMigration",
@@ -1196,7 +1223,7 @@
     ]
   },
   "CometVideoHomeFeedSectionsListPaginationQuery": {
-    "doc_id": "29661362943547843",
+    "doc_id": "30753801694209283",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometUFIShareActionMigration",
@@ -1269,7 +1296,7 @@
     "relay_providers": []
   },
   "CommunityNotesWriteNoteInputDialogCreateNoteMutation": {
-    "doc_id": "28601228129550696",
+    "doc_id": "29503179069290977",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometImmersivePhotoCanUserDisable3DMotion",
@@ -1302,7 +1329,7 @@
     "relay_providers": []
   },
   "ComposerStoryCreateMutation": {
-    "doc_id": "30535141016172950",
+    "doc_id": "28655098754163758",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -1340,7 +1367,7 @@
     ]
   },
   "ComposerStoryEditMutation": {
-    "doc_id": "41239852472279708",
+    "doc_id": "30045466575058093",
     "relay_providers": [
       "CometComposerPPEAddCollaboratorsEnabled",
       "CometFeedShareMedia_shouldPrefetchShareImage",
@@ -1417,7 +1444,7 @@
     "relay_providers": []
   },
   "EntityQualityComplianceEnforcementDetailsDialogQuery": {
-    "doc_id": "29241641365516992",
+    "doc_id": "29449528704727616",
     "relay_providers": []
   },
   "EventCometComposerInterceptionPreviewDialogQuery": {
@@ -1429,7 +1456,7 @@
     "relay_providers": []
   },
   "EventCometDashboardRootQuery": {
-    "doc_id": "40671314139149502",
+    "doc_id": "30363895793198554",
     "relay_providers": []
   },
   "EventCometExportDialogQuery": {
@@ -1441,19 +1468,15 @@
     "relay_providers": []
   },
   "EventCometGuestlistDetailsRootQuery": {
-    "doc_id": "9829506253770572",
+    "doc_id": "30457221677214351",
     "relay_providers": []
   },
   "EventCometHomeLOVRootQuery": {
-    "doc_id": "29960280693597399",
+    "doc_id": "29382106668123019",
     "relay_providers": []
   },
   "EventCometHostGuidanceSeeMoreDialogQuery": {
     "doc_id": "9581230278591396",
-    "relay_providers": []
-  },
-  "EventCometJoinMessageDialogQuery": {
-    "doc_id": "27111216835205889",
     "relay_providers": []
   },
   "EventCometLightweightCreatePreviewDialogRootQuery": {
@@ -1477,15 +1500,15 @@
     "relay_providers": []
   },
   "EventCometMemberPendingPostsDialogQuery": {
-    "doc_id": "31689939750607516",
+    "doc_id": "40684585297851339",
     "relay_providers": []
   },
   "EventCometMemberScheduledPostsDialogQuery": {
-    "doc_id": "29967667489523215",
+    "doc_id": "29959712120287676",
     "relay_providers": []
   },
   "EventCometModminReviewFolderDialogQuery": {
-    "doc_id": "30391117080492254",
+    "doc_id": "29659713513637468",
     "relay_providers": []
   },
   "EventCometPerformersCardQuery": {
@@ -1501,7 +1524,7 @@
     "relay_providers": []
   },
   "EventCometPermalinkEntityHeaderRefetchQuery": {
-    "doc_id": "30063938813198729",
+    "doc_id": "30051125207845084",
     "relay_providers": []
   },
   "EventCometPermalinkMoreActionsMenuQuery": {
@@ -1509,7 +1532,7 @@
     "relay_providers": []
   },
   "EventCometSuggestedEventsCardPaginationQuery": {
-    "doc_id": "27510320531912321",
+    "doc_id": "30354692407456613",
     "relay_providers": []
   },
   "EventCometTicketURIClickedAsyncLogMutation": {
@@ -1525,7 +1548,7 @@
     "relay_providers": []
   },
   "FBAnswersCometRootQuery": {
-    "doc_id": "40633394209608682",
+    "doc_id": "29168078256226197",
     "relay_providers": []
   },
   "FBECometActorProvider_ldp_app_store_adminQuery": {
@@ -1765,7 +1788,7 @@
     ]
   },
   "FBReelsEntityDialogImplQuery": {
-    "doc_id": "30008212872116778",
+    "doc_id": "29589357474007599",
     "relay_providers": []
   },
   "FBReelsFeedbackRightRailWithCommentPreloadingQuery": {
@@ -1812,10 +1835,6 @@
     "doc_id": "25318561574484441",
     "relay_providers": []
   },
-  "FBUnifiedVideoBakedInTextAnnouncerQuery": {
-    "doc_id": "40239353162379515",
-    "relay_providers": []
-  },
   "FBUnifiedVideoDeleteMutation": {
     "doc_id": "9393544777380398",
     "relay_providers": []
@@ -1825,9 +1844,10 @@
     "relay_providers": []
   },
   "FBUnifiedVideoEntityDialogImplQuery": {
-    "doc_id": "29775173925501427",
+    "doc_id": "30155584354126117",
     "relay_providers": [
       "CometAudioLanguageUtils_comet_translations_revamp_preferred_languages_gk",
+      "CometFBSeries_comet_fb_series_prototype_gk",
       "CometReels_enable_e2e_logging_gk",
       "FBReels_enable_view_dubbed_audio_type_gk",
       "FBUnifiedVideoCometVideoMedia_comet_photosensitive_content_warning_gk",
@@ -1871,9 +1891,10 @@
     "relay_providers": []
   },
   "FBUnifiedVideoSaveMutation": {
-    "doc_id": "29524515330534402",
+    "doc_id": "29185317831140646",
     "relay_providers": [
       "CometAudioLanguageUtils_comet_translations_revamp_preferred_languages_gk",
+      "CometFBSeries_comet_fb_series_prototype_gk",
       "CometReels_enable_e2e_logging_gk",
       "FBReels_enable_view_dubbed_audio_type_gk",
       "FBUnifiedVideoCometVideoMedia_comet_photosensitive_content_warning_gk",
@@ -1893,7 +1914,7 @@
     ]
   },
   "FBUnifiedVideoScopedSearchDiscoveryHubResultsQuery": {
-    "doc_id": "29674740642209780",
+    "doc_id": "29598557943170471",
     "relay_providers": []
   },
   "FBUnifiedVideoSeenStateMutation": {
@@ -1905,9 +1926,10 @@
     "relay_providers": []
   },
   "FBUnifiedVideoUnsaveMutation": {
-    "doc_id": "29427756190178505",
+    "doc_id": "29122995450736398",
     "relay_providers": [
       "CometAudioLanguageUtils_comet_translations_revamp_preferred_languages_gk",
+      "CometFBSeries_comet_fb_series_prototype_gk",
       "CometReels_enable_e2e_logging_gk",
       "FBReels_enable_view_dubbed_audio_type_gk",
       "FBUnifiedVideoCometVideoMedia_comet_photosensitive_content_warning_gk",
@@ -2003,7 +2025,7 @@
     "relay_providers": []
   },
   "FandomChallengeSubmissionsFeedPaginationQuery": {
-    "doc_id": "30102102726059989",
+    "doc_id": "30222525480766561",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -2037,7 +2059,7 @@
     ]
   },
   "FandomChallengeYourEntriesFeedPaginationQuery": {
-    "doc_id": "40750603721250482",
+    "doc_id": "29695808883362412",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -2119,7 +2141,7 @@
     "relay_providers": []
   },
   "FundraiserCometProfileListDialogQuery": {
-    "doc_id": "28143828255239913",
+    "doc_id": "28531137629895194",
     "relay_providers": []
   },
   "FundraiserDonateToEndedFundraiserButtonQuery": {
@@ -2139,7 +2161,7 @@
     "relay_providers": []
   },
   "FundraiserPageActivityFeedPaginationQuery": {
-    "doc_id": "41210171085293094",
+    "doc_id": "29374152622255161",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -2181,7 +2203,7 @@
     "relay_providers": []
   },
   "FundraiserPageContentQuery": {
-    "doc_id": "29256784607356534",
+    "doc_id": "30418401091098994",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -2223,7 +2245,7 @@
     "relay_providers": []
   },
   "FundraiserPageHoistedFeedStoryCardQuery": {
-    "doc_id": "28958970397115624",
+    "doc_id": "30072565679033683",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -2269,7 +2291,7 @@
     "relay_providers": []
   },
   "FundraiserUpdatesCardRefetchQuery": {
-    "doc_id": "28794273070245815",
+    "doc_id": "29562178906775809",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -2378,7 +2400,7 @@
     "relay_providers": []
   },
   "GroupCometJoinForumMutation": {
-    "doc_id": "29431309663147825",
+    "doc_id": "29019901211039917",
     "relay_providers": [
       "GroupsCometGYSJUnifiedUnitCardImageHeight",
       "GroupsCometGroupChatLazyLoadLastMessageSnippet",
@@ -2386,11 +2408,11 @@
     ]
   },
   "GroupsCometAdminActivityLogItemSeeDetailsDialogQuery": {
-    "doc_id": "29788486074169793",
+    "doc_id": "29864108326539701",
     "relay_providers": []
   },
   "GroupsCometAdmodChatsPendingPostReviewDialogQuery": {
-    "doc_id": "29463439223322091",
+    "doc_id": "29888888660747959",
     "relay_providers": []
   },
   "GroupsCometAdmodChatsReviewDialogQuery": {
@@ -2438,13 +2460,13 @@
     "relay_providers": []
   },
   "GroupsCometDiscussionLayoutRootQuery": {
-    "doc_id": "28362840073412508",
+    "doc_id": "29632935162989691",
     "relay_providers": [
       "GroupsCometGroupChatLazyLoadLastMessageSnippet"
     ]
   },
   "GroupsCometDiscussionNullStateRootQuery": {
-    "doc_id": "29157469760555993",
+    "doc_id": "29533863699580658",
     "relay_providers": []
   },
   "GroupsCometEditRoleDetailsNotificationDialogQuery": {
@@ -2478,7 +2500,7 @@
     "relay_providers": []
   },
   "GroupsCometFeedHoistedStoriesnPaginationQuery": {
-    "doc_id": "41351763061075564",
+    "doc_id": "30244265198507390",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -2512,7 +2534,7 @@
     ]
   },
   "GroupsCometFeedRegularStoriesPaginationQuery": {
-    "doc_id": "30160673620183003",
+    "doc_id": "29845199928498411",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -2554,7 +2576,7 @@
     "relay_providers": []
   },
   "GroupsCometHighlightsPaginationQuery": {
-    "doc_id": "29554695727518190",
+    "doc_id": "29229917706686115",
     "relay_providers": [
       "GHLShouldChangeSponsoredDataFieldName",
       "GroupsCometGroupChatLazyLoadLastMessageSnippet",
@@ -2589,11 +2611,11 @@
     "relay_providers": []
   },
   "GroupsCometLoggedOutPermalinkQuery": {
-    "doc_id": "40845201378458476",
+    "doc_id": "29378105891832604",
     "relay_providers": []
   },
   "GroupsCometMemberPendingPostsDialogQuery": {
-    "doc_id": "29593106173657960",
+    "doc_id": "28676626812012648",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -2627,7 +2649,7 @@
     ]
   },
   "GroupsCometMemberPendingPostsFeedPaginationQuery": {
-    "doc_id": "29689902077314299",
+    "doc_id": "29490015207332422",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -2751,7 +2773,7 @@
     "relay_providers": []
   },
   "GroupsCometSingleCategoryContentQuery": {
-    "doc_id": "29131627876539992",
+    "doc_id": "29035442386132967",
     "relay_providers": []
   },
   "GroupsCometUFIAnonActorSwitcherMenuQuery": {
@@ -3045,15 +3067,15 @@
     "relay_providers": []
   },
   "MWLiveUpdatesActiveEventFallbackQuery": {
-    "doc_id": "29860985656829224",
+    "doc_id": "41787378864194515",
     "relay_providers": []
   },
   "MWLiveUpdatesBoxScoreDialogQuery": {
-    "doc_id": "29715734848085448",
+    "doc_id": "40598274519815802",
     "relay_providers": []
   },
   "MWLiveUpdatesMatchBannerQuery": {
-    "doc_id": "29299698606366048",
+    "doc_id": "31784723301119843",
     "relay_providers": []
   },
   "MWMarketingMessagesManageDialogQuery": {
@@ -3251,7 +3273,7 @@
     "relay_providers": []
   },
   "PagesCometUnownedFeedContainerFeedQuery": {
-    "doc_id": "29413444658276909",
+    "doc_id": "29348361718166262",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -3285,7 +3307,7 @@
     ]
   },
   "PagesCometUnownedFeedPaginationQuery": {
-    "doc_id": "29868721966092037",
+    "doc_id": "29382265724800885",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -3359,7 +3381,7 @@
     "relay_providers": []
   },
   "ProfileCometAboutAppSectionQuery": {
-    "doc_id": "30552716404330295",
+    "doc_id": "30017437541276579",
     "relay_providers": []
   },
   "ProfileCometAd4AdSectionCTWAAMLandingOnClickMutation": {
@@ -3390,21 +3412,21 @@
     "doc_id": "27733032642961647",
     "relay_providers": []
   },
+  "ProfileCometAppCollectionListRendererPaginationQuery": {
+    "doc_id": "29738112455818191",
+    "relay_providers": [
+      "FBProfile_enable_perf_improv_gk"
+    ]
+  },
   "ProfileCometAppCollectionPhotosRendererPaginationQuery": {
     "doc_id": "27028962643386672",
     "relay_providers": []
   },
-  "ProfileCometAppCollectionReelsPlaylistsPaginationQuery": {
-    "doc_id": "29375066682148754",
-    "relay_providers": [
-      "ProfileCometReelsSeriesGK",
-      "ProfileCometReelsSeriesGK"
-    ]
-  },
   "ProfileCometAppCollectionReelsRendererPaginationQuery": {
-    "doc_id": "30154247634263636",
+    "doc_id": "29836772065947384",
     "relay_providers": [
       "CometAudioLanguageUtils_comet_translations_revamp_preferred_languages_gk",
+      "CometFBSeries_comet_fb_series_prototype_gk",
       "CometReels_enable_e2e_logging_gk",
       "FBReelsMediaFooter_comet_enable_reels_ads_gk",
       "FBReels_deprecate_short_form_video_context_gk",
@@ -3426,9 +3448,10 @@
     ]
   },
   "ProfileCometAppSectionFeedPaginationQuery": {
-    "doc_id": "29320469280958152",
+    "doc_id": "29672780402379761",
     "relay_providers": [
       "CometAudioLanguageUtils_comet_translations_revamp_preferred_languages_gk",
+      "CometFBSeries_comet_fb_series_prototype_gk",
       "CometReels_enable_e2e_logging_gk",
       "CometUFIReactionsEnableShortName",
       "FBProfile_enable_perf_improv_gk",
@@ -3454,9 +3477,10 @@
     ]
   },
   "ProfileCometAppSectionFeedRootQuery": {
-    "doc_id": "29704716055859586",
+    "doc_id": "27911198268578693",
     "relay_providers": [
       "CometAudioLanguageUtils_comet_translations_revamp_preferred_languages_gk",
+      "CometFBSeries_comet_fb_series_prototype_gk",
       "CometReels_enable_e2e_logging_gk",
       "CometUFIReactionsEnableShortName",
       "FBProfile_enable_perf_improv_gk",
@@ -3535,7 +3559,7 @@
     ]
   },
   "ProfileCometHeaderQuery": {
-    "doc_id": "29182649358096821",
+    "doc_id": "28579687685040726",
     "relay_providers": [
       "CometStatusEnabled"
     ]
@@ -3545,7 +3569,7 @@
     "relay_providers": []
   },
   "ProfileCometLoggedOutRootQuery": {
-    "doc_id": "29303312325978462",
+    "doc_id": "30486430327625043",
     "relay_providers": []
   },
   "ProfileCometManageSectionsDialogQuery": {
@@ -3557,7 +3581,7 @@
     "relay_providers": []
   },
   "ProfileCometMentionsFeedQuery": {
-    "doc_id": "40672029139110978",
+    "doc_id": "29958765507094981",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -3591,7 +3615,7 @@
     ]
   },
   "ProfileCometMentionsFeedRefetchQuery": {
-    "doc_id": "29607278878912248",
+    "doc_id": "29315265378094846",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -3641,7 +3665,7 @@
     "relay_providers": []
   },
   "ProfileCometPinFeatureMutation": {
-    "doc_id": "28269312579412263",
+    "doc_id": "29910656348564347",
     "relay_providers": [
       "ProfileCometFeaturedHighlightsPortraitAspectRatioGK"
     ]
@@ -3681,7 +3705,7 @@
     "relay_providers": []
   },
   "ProfileCometRootLeftNavMenuQuery": {
-    "doc_id": "41174940312152136",
+    "doc_id": "41958919187040468",
     "relay_providers": [
       "ProdashDeferNavBadge",
       "ProdashIncludeSyncNavBadge"
@@ -3692,15 +3716,16 @@
     "relay_providers": []
   },
   "ProfileCometSetBioMutation": {
-    "doc_id": "29950573044526253",
+    "doc_id": "28621906230817685",
     "relay_providers": [
       "ProfileCometFeaturedHighlightsPortraitAspectRatioGK"
     ]
   },
   "ProfileCometSingleAppCollectionRootQuery": {
-    "doc_id": "40609302162047975",
+    "doc_id": "30770895925833163",
     "relay_providers": [
       "CometAudioLanguageUtils_comet_translations_revamp_preferred_languages_gk",
+      "CometFBSeries_comet_fb_series_prototype_gk",
       "CometReels_enable_e2e_logging_gk",
       "CometUFIReactionsEnableShortName",
       "FBProfile_enable_perf_improv_gk",
@@ -3726,13 +3751,13 @@
     ]
   },
   "ProfileCometTilesFeedPaginationQuery": {
-    "doc_id": "41425989883666391",
+    "doc_id": "29653375030950225",
     "relay_providers": [
       "ProfileCometFeaturedHighlightsPortraitAspectRatioGK"
     ]
   },
   "ProfileCometTimelineFeedQuery": {
-    "doc_id": "29817155441241141",
+    "doc_id": "29562913980037802",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -3766,7 +3791,7 @@
     ]
   },
   "ProfileCometTimelineFeedRefetchQuery": {
-    "doc_id": "29561801190145173",
+    "doc_id": "28791212097224566",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -3800,9 +3825,10 @@
     ]
   },
   "ProfileCometTopAppSectionQuery": {
-    "doc_id": "29409676478682182",
+    "doc_id": "29792400563710054",
     "relay_providers": [
       "CometAudioLanguageUtils_comet_translations_revamp_preferred_languages_gk",
+      "CometFBSeries_comet_fb_series_prototype_gk",
       "CometReels_enable_e2e_logging_gk",
       "CometUFIReactionsEnableShortName",
       "FBProfile_enable_perf_improv_gk",
@@ -3828,7 +3854,7 @@
     ]
   },
   "ProfileCometUnpinFeatureMutation": {
-    "doc_id": "29282758851382109",
+    "doc_id": "30196675603249481",
     "relay_providers": [
       "ProfileCometFeaturedHighlightsPortraitAspectRatioGK"
     ]
@@ -3846,7 +3872,7 @@
     "relay_providers": []
   },
   "ProfilePlusCometLoggedOutRootQuery": {
-    "doc_id": "28877062831967586",
+    "doc_id": "29214051061627485",
     "relay_providers": [
       "ProfileCometFeaturedHighlightsPortraitAspectRatioGK"
     ]
@@ -3924,7 +3950,7 @@
     "relay_providers": []
   },
   "SearchCometResultsInitialResultsQuery": {
-    "doc_id": "29691286247194321",
+    "doc_id": "30139593285731424",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -3959,7 +3985,7 @@
     ]
   },
   "SearchCometResultsPaginatedResultsQuery": {
-    "doc_id": "30075047865515231",
+    "doc_id": "30059728940301011",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -4133,7 +4159,7 @@
     "relay_providers": []
   },
   "WPSearchInternResultsQuery": {
-    "doc_id": "29386721094288105",
+    "doc_id": "29322452447435580",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -4167,7 +4193,7 @@
     ]
   },
   "WPSearchInternResultsWrapperRefetchQuery": {
-    "doc_id": "30233938456295610",
+    "doc_id": "29559633666980309",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -4221,7 +4247,7 @@
     "relay_providers": []
   },
   "fetchComposerPostCreationStatusQuery": {
-    "doc_id": "29326187957044053",
+    "doc_id": "28744937071846299",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -4271,7 +4297,7 @@
     "relay_providers": []
   },
   "groupsCometFetchStoryQuery": {
-    "doc_id": "29966886102915349",
+    "doc_id": "29447650551522108",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -4322,6 +4348,10 @@
   },
   "triggerGroupsCometHeaderInviteWithEmailExposureQuery": {
     "doc_id": "29605900845690284",
+    "relay_providers": []
+  },
+  "useAdCenterCollapsedSummaryGatingQuery": {
+    "doc_id": "29062941133339567",
     "relay_providers": []
   },
   "useAdsCouponCometEnrollMutation_enrollMutation": {
@@ -4608,7 +4638,7 @@
     "relay_providers": []
   },
   "useComposerCreatePostSubscription": {
-    "doc_id": "29396833113288925",
+    "doc_id": "29915706364782223",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -4705,11 +4735,11 @@
     "relay_providers": []
   },
   "useEventCometCohostMutation": {
-    "doc_id": "29298784449816031",
+    "doc_id": "29390850423912797",
     "relay_providers": []
   },
   "useEventCometDeleteMutation": {
-    "doc_id": "29203494386017124",
+    "doc_id": "29763217433271963",
     "relay_providers": []
   },
   "useEventCometGuestlistDetailsListEmailMembersPaginationQuery": {
@@ -4717,7 +4747,7 @@
     "relay_providers": []
   },
   "useEventCometGuestlistDetailsListFriendsUsersPaginationQuery": {
-    "doc_id": "30019020581046386",
+    "doc_id": "29944605631843866",
     "relay_providers": []
   },
   "useEventCometGuestlistDetailsListIGUsersPaginationQuery": {
@@ -4725,7 +4755,7 @@
     "relay_providers": []
   },
   "useEventCometGuestlistDetailsListOthersUsersPaginationQuery": {
-    "doc_id": "9997504537006565",
+    "doc_id": "30160517810219879",
     "relay_providers": []
   },
   "useEventCometGuestlistDetailsListSMSMembersPaginationQuery": {
@@ -4949,7 +4979,7 @@
     "relay_providers": []
   },
   "useGroupCoverPhotoUpdateMutation": {
-    "doc_id": "31042389168684376",
+    "doc_id": "29614052434902191",
     "relay_providers": [
       "CometFeedShareMedia_shouldPrefetchShareImage",
       "CometFeedStory_enable_post_permalink_white_space_click",
@@ -5095,7 +5125,7 @@
     ]
   },
   "useGroupsCometPinUnitMutation": {
-    "doc_id": "42256162093983224",
+    "doc_id": "30512548488348014",
     "relay_providers": [
       "GHLShouldChangeSponsoredDataFieldName",
       "GroupsCometGroupChatLazyLoadLastMessageSnippet",
@@ -5104,7 +5134,7 @@
     ]
   },
   "useGroupsCometSetParticipantApprovalMutation": {
-    "doc_id": "29461152576851680",
+    "doc_id": "29298724066422744",
     "relay_providers": []
   },
   "useGroupsCometSetParticipantApprovalWithAdminAssistCriteriaMutation": {
@@ -5130,7 +5160,7 @@
     ]
   },
   "useGroupsCometUnpinUnitMutation": {
-    "doc_id": "28824699223875628",
+    "doc_id": "40765636669749900",
     "relay_providers": [
       "GHLShouldChangeSponsoredDataFieldName",
       "GroupsCometGroupChatLazyLoadLastMessageSnippet",
@@ -5161,7 +5191,7 @@
     "relay_providers": []
   },
   "useInstreamAdsFetcherQuery": {
-    "doc_id": "29278923938467917",
+    "doc_id": "29270283315965656",
     "relay_providers": []
   },
   "useInstreamAdsHaloFetcherQuery": {
@@ -5291,7 +5321,7 @@
     "relay_providers": []
   },
   "useMetaSupportAssistantVoiceOnboardingNuxQuery": {
-    "doc_id": "27116697791312599",
+    "doc_id": "29518296434499070",
     "relay_providers": []
   },
   "useOptimizationApply_approveMutation": {
@@ -5323,7 +5353,7 @@
     "relay_providers": []
   },
   "useProfileCometDirectorySingleCheckboxSaveMutation": {
-    "doc_id": "29016952791334257",
+    "doc_id": "29676102462008565",
     "relay_providers": [
       "ProfileCometFeaturedHighlightsPortraitAspectRatioGK"
     ]
