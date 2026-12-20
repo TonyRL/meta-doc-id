@@ -462,10 +462,6 @@
     "doc_id": "40688981277412086",
     "relay_providers": []
   },
-  "CometGamingFacepileDetailDialogQuery": {
-    "doc_id": "23978337588437667",
-    "relay_providers": []
-  },
   "CometGamingGamesLoggedOutRootQuery": {
     "doc_id": "36599067736373936",
     "relay_providers": []
@@ -598,10 +594,6 @@
   },
   "CometInformLabelActions_hideNITMutation": {
     "doc_id": "8359610914163872",
-    "relay_providers": []
-  },
-  "CometInstantGamesHubContentPaginationQuery": {
-    "doc_id": "9781012728644524",
     "relay_providers": []
   },
   "CometLegalReportLogRedirectionMutation": {
@@ -813,6 +805,14 @@
   },
   "CometPFTFUnfollowMutation": {
     "doc_id": "9665997426846728",
+    "relay_providers": []
+  },
+  "CometPageAdminLeftNavAdCenterMenuItemBadgeQuery": {
+    "doc_id": "29566509989630041",
+    "relay_providers": []
+  },
+  "CometPageAdminLeftNavMenuRefetchQuery": {
+    "doc_id": "24572371359050749",
     "relay_providers": []
   },
   "CometPageCardsContainerQuery": {
@@ -2528,10 +2528,6 @@
       "WorkCometIsEmployeeGKProvider"
     ]
   },
-  "GroupsCometHistoryDialogQuery": {
-    "doc_id": "27630770049879206",
-    "relay_providers": []
-  },
   "GroupsCometInlineComposerRendererUpdateQuery": {
     "doc_id": "28905368539119802",
     "relay_providers": [
@@ -3214,6 +3210,14 @@
   },
   "PagesCometAdminEditingSectionDialogQuery": {
     "doc_id": "26592596267010823",
+    "relay_providers": []
+  },
+  "PagesCometAdminPageSelectorPopoverRootQuery": {
+    "doc_id": "25005635249053783",
+    "relay_providers": []
+  },
+  "PagesCometAdminRootQuery": {
+    "doc_id": "28705288592393993",
     "relay_providers": []
   },
   "PagesCometUnownedFeedContainerFeedQuery": {
