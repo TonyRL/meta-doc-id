@@ -613,6 +613,10 @@
     "doc_id": "30160905323597480",
     "relay_providers": []
   },
+  "PolarisAutoClipFeatureSuggestionsQuery": {
+    "doc_id": "29449068864705899",
+    "relay_providers": []
+  },
   "PolarisAutomaticPreviewsDisabledContextProviderQuery": {
     "doc_id": "36445470711719123",
     "relay_providers": []
@@ -843,7 +847,7 @@
     "relay_providers": []
   },
   "PolarisFeedRootPaginationCachedQuery_subscribe": {
-    "doc_id": "41260003833613225",
+    "doc_id": "41037008622611514",
     "relay_providers": [
       "PolarisAdDebugToolEnabled",
       "PolarisFeaturesViewCountEnabled",
@@ -858,7 +862,7 @@
     ]
   },
   "PolarisFeedTimelineRootV2Query": {
-    "doc_id": "30119249694430012",
+    "doc_id": "30166795733008947",
     "relay_providers": [
       "PolarisAdDebugToolEnabled",
       "PolarisFeaturesViewCountEnabled",
@@ -991,7 +995,7 @@
     "relay_providers": []
   },
   "PolarisLocationPageTabContentQuery": {
-    "doc_id": "29646857618258745",
+    "doc_id": "29539347765685689",
     "relay_providers": [
       "PolarisFeaturesViewCountEnabled",
       "PolarisSEOIsCrawler",
@@ -999,7 +1003,7 @@
     ]
   },
   "PolarisLocationPageTabContentQuery_connection": {
-    "doc_id": "40605961632380819",
+    "doc_id": "29421480377532890",
     "relay_providers": [
       "PolarisFeaturesViewCountEnabled",
       "PolarisSEOIsCrawler",
@@ -1146,7 +1150,7 @@
     "relay_providers": []
   },
   "PolarisPostActionLoadPostQueryShortcodeQuery": {
-    "doc_id": "29435611339423810",
+    "doc_id": "29484480264496033",
     "relay_providers": [
       "PolarisAdDebugToolEnabled",
       "PolarisFeaturesViewCountEnabled",
@@ -1270,7 +1274,7 @@
     "relay_providers": []
   },
   "PolarisPostRootQuery": {
-    "doc_id": "29895397723478587",
+    "doc_id": "29878971921787941",
     "relay_providers": [
       "PolarisAdDebugToolEnabled",
       "PolarisFeaturesViewCountEnabled",
@@ -1316,7 +1320,7 @@
     ]
   },
   "PolarisProfilePostsQuery": {
-    "doc_id": "29697783906507096",
+    "doc_id": "29516884687930492",
     "relay_providers": [
       "PolarisFeaturesViewCountEnabled",
       "PolarisLinksInMediaEnabled",
@@ -1329,7 +1333,7 @@
     ]
   },
   "PolarisProfilePostsTabContentQuery_connection": {
-    "doc_id": "29362587573390434",
+    "doc_id": "29449724954648667",
     "relay_providers": [
       "PolarisFeaturesViewCountEnabled",
       "PolarisLinksInMediaEnabled",
@@ -1421,7 +1425,7 @@
     "relay_providers": []
   },
   "PolarisSettingsDesktopContainerQuery": {
-    "doc_id": "28964761583166778",
+    "doc_id": "30359113470340933",
     "relay_providers": []
   },
   "PolarisShareSheetV3NullStateQuery": {
