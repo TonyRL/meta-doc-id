@@ -81,10 +81,6 @@
     "doc_id": "28939056629088761",
     "relay_providers": []
   },
-  "AuthenticityCometSyncFeedbackStatusFetcherQuery": {
-    "doc_id": "25919611364303663",
-    "relay_providers": []
-  },
   "BSPCometCMSContentRootQuery": {
     "doc_id": "10044133082299567",
     "relay_providers": []
@@ -692,18 +688,6 @@
   },
   "CometMarketplaceNUXUpdateStateMutation": {
     "doc_id": "23955024057437109",
-    "relay_providers": []
-  },
-  "CometMarketplaceNonPersonalizedFeedContentPaginationFragmentQuery": {
-    "doc_id": "37452162141048982",
-    "relay_providers": []
-  },
-  "CometMarketplaceNonPersonalizedFeedRootQuery": {
-    "doc_id": "28502740855986107",
-    "relay_providers": []
-  },
-  "CometMarketplaceNonPersonalizedLeftRailContainerQuery": {
-    "doc_id": "28913718121645646",
     "relay_providers": []
   },
   "CometMarketplaceRealEstateFastPinMiniPDPWrapperQuery": {
@@ -3110,10 +3094,6 @@
     "doc_id": "27241698915422485",
     "relay_providers": []
   },
-  "MarketplaceNonPersonalizedFeedBuyLocationDialogQuery": {
-    "doc_id": "27381217034838659",
-    "relay_providers": []
-  },
   "MarketplacePDPC2CMediaViewerWithImagesQuery": {
     "doc_id": "10059604367394414",
     "relay_providers": []
@@ -3675,6 +3655,10 @@
     "relay_providers": [
       "ProfileCometFeaturedHighlightsPortraitAspectRatioGK"
     ]
+  },
+  "ProfileCometShareableLinksheetRootQuery": {
+    "doc_id": "28375640195469134",
+    "relay_providers": []
   },
   "ProfileCometSingleAppCollectionRootQuery": {
     "doc_id": "30770895925833163",
@@ -5235,10 +5219,6 @@
   },
   "useMarketplaceDeleteStoryMutation": {
     "doc_id": "8394230914035392",
-    "relay_providers": []
-  },
-  "useMarketplaceNonPersonalizedSetPartnerMutation": {
-    "doc_id": "8249225285202109",
     "relay_providers": []
   },
   "useMarketplaceRelistAndDeleteMutation": {
