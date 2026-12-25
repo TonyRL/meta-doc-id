@@ -1421,6 +1421,13 @@
     "doc_id": "25933738672965566",
     "relay_providers": []
   },
+  "PolarisStoriesV3HighlightsLoggedOutPagePaginationQuery": {
+    "doc_id": "42426676126931637",
+    "relay_providers": [
+      "PolarisCommunityNoteStoriesLabelEnabled",
+      "PolarisLegalReportEnabled"
+    ]
+  },
   "PolarisStoriesV3ReelPageGalleryQuery": {
     "doc_id": "29558612610465144",
     "relay_providers": []
