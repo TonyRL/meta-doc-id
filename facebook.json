@@ -1430,6 +1430,10 @@
     "doc_id": "31626048943710282",
     "relay_providers": []
   },
+  "EventCometGuestlistDetailsRootQuery": {
+    "doc_id": "30457221677214351",
+    "relay_providers": []
+  },
   "EventCometHomeLOVRootQuery": {
     "doc_id": "29382106668123019",
     "relay_providers": []
