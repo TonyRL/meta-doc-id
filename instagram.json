@@ -11,10 +11,6 @@
     "doc_id": "41499489089635268",
     "relay_providers": []
   },
-  "CookieCategoryMutation": {
-    "doc_id": "9864457660334461",
-    "relay_providers": []
-  },
   "FXAccountsCenterAdvancedProtectionFAQQuestionQuery": {
     "doc_id": "26505028145787463",
     "relay_providers": []
@@ -530,7 +526,7 @@
     "relay_providers": []
   },
   "PolarisAPISendTwoFactorLoginWhatsappMutation": {
-    "doc_id": "29410416525294051",
+    "doc_id": "29624199543866932",
     "relay_providers": []
   },
   "PolarisAPITopsearchQuery": {
@@ -642,7 +638,7 @@
     "relay_providers": []
   },
   "PolarisBoostEditAudienceScreenQuery": {
-    "doc_id": "40411900301787485",
+    "doc_id": "29582896181360993",
     "relay_providers": []
   },
   "PolarisBoostIGFAGraduationQEExposureUtilQuery": {
@@ -1811,7 +1807,7 @@
     "relay_providers": []
   },
   "usePolarisRestrictMutation": {
-    "doc_id": "28716354188043321",
+    "doc_id": "29367709339551413",
     "relay_providers": []
   },
   "usePolarisSaveMediaSaveMutation": {
@@ -1859,7 +1855,7 @@
     "relay_providers": []
   },
   "usePolarisUnrestrictMutation": {
-    "doc_id": "29705856365707053",
+    "doc_id": "28401178956225223",
     "relay_providers": []
   },
   "usePolarisUpdateFeedFavoritesUpdatableFavoriteMutation": {
