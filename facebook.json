@@ -297,10 +297,6 @@
     "doc_id": "29347117308258898",
     "relay_providers": []
   },
-  "CometAlbumViewerDropdownMenuQuery": {
-    "doc_id": "25752964124404540",
-    "relay_providers": []
-  },
   "CometAppStoreFBECommerceAccountMutation": {
     "doc_id": "9818472174872464",
     "relay_providers": []
@@ -702,10 +698,6 @@
     "doc_id": "29904276615870982",
     "relay_providers": []
   },
-  "CometMarketplaceRecordPDPDwellTimeMutation": {
-    "doc_id": "24177643518491637",
-    "relay_providers": []
-  },
   "CometMarketplaceSearchHistoryClearMutation": {
     "doc_id": "9796617970420881",
     "relay_providers": []
@@ -797,6 +789,14 @@
   },
   "CometPFTFUnfollowMutation": {
     "doc_id": "9665997426846728",
+    "relay_providers": []
+  },
+  "CometPageAdminLeftNavAdCenterMenuItemBadgeQuery": {
+    "doc_id": "29566509989630041",
+    "relay_providers": []
+  },
+  "CometPageAdminLeftNavMenuRefetchQuery": {
+    "doc_id": "24572371359050749",
     "relay_providers": []
   },
   "CometPageCardsContainerQuery": {
@@ -3183,6 +3183,10 @@
   },
   "PagesCometAdminEditingSectionDialogQuery": {
     "doc_id": "26592596267010823",
+    "relay_providers": []
+  },
+  "PagesCometAdminPageSelectorPopoverRootQuery": {
+    "doc_id": "25005635249053783",
     "relay_providers": []
   },
   "PagesCometUnownedFeedContainerFeedQuery": {
