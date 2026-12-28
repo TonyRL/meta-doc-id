@@ -59,6 +59,10 @@
     "doc_id": "40818031931129633",
     "relay_providers": []
   },
+  "FXAccountsCenterTwoFactorSelectCountryDialogQuery": {
+    "doc_id": "26489051694022296",
+    "relay_providers": []
+  },
   "FXAccountsCenterTwoFactorStartRootQuery": {
     "doc_id": "28496391756646675",
     "relay_providers": []
@@ -1506,6 +1510,18 @@
     "doc_id": "28194500470179954",
     "relay_providers": []
   },
+  "StandaloneDataFromPartnersAccountDetailsDialogIsEligibleForFetaInAdPreferencesQuery": {
+    "doc_id": "9763259853786837",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersAccountDetailsDialogQuery": {
+    "doc_id": "26822001897417063",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersAccountDetailsDialogValidateTokenQuery": {
+    "doc_id": "25125005530515670",
+    "relay_providers": []
+  },
   "StandaloneDataFromPartnersUserGrainChoiceDialogBwPQuery": {
     "doc_id": "24441850978736561",
     "relay_providers": []
@@ -1516,6 +1532,14 @@
   },
   "StandaloneDataFromPartnersUserGrainChoiceDialogValidateTokenQuery": {
     "doc_id": "32704433449204424",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersUserGrainSeeExampleDialogQuery": {
+    "doc_id": "26081929004823605",
+    "relay_providers": []
+  },
+  "StandaloneDataFromPartnersUserGrainSeeExampleDialogValidateTokenQuery": {
+    "doc_id": "26285389114488679",
     "relay_providers": []
   },
   "WmiIgdFetchIrisSeqIdQuery": {

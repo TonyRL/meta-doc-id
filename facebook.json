@@ -406,7 +406,7 @@
     "relay_providers": []
   },
   "CometFBPayECPBaseComponentDataQuery": {
-    "doc_id": "29540231798959265",
+    "doc_id": "40831791726467988",
     "relay_providers": []
   },
   "CometFRXProfileSelectionDataSourceQuery": {
@@ -3145,6 +3145,21 @@
     "doc_id": "27506364599021267",
     "relay_providers": []
   },
+  "NotesPermalinkCometRootQuery": {
+    "doc_id": "29710411608591567",
+    "relay_providers": [
+      "CometUFICommentActionLinkStableIDs",
+      "CometUFICommentActionLinksRewriteEnabled",
+      "CometUFICommentAutoTranslationType",
+      "CometUFICommentAvatarStickerAnimatedImage",
+      "CometUFIReactionsEnableShortName",
+      "CometUFIShareActionMigration",
+      "CometUFISingleLineUFI",
+      "GHLShouldChangeSponsoredDataFieldName",
+      "IsWorkUser",
+      "ShowWorkplaceAgentAttribution"
+    ]
+  },
   "P2MAttachBankSlipDialogQuery": {
     "doc_id": "9534661689958012",
     "relay_providers": []
@@ -4069,10 +4084,6 @@
   },
   "VideoPlayerRelayFragmentRefetchQuery": {
     "doc_id": "26766329579710968",
-    "relay_providers": []
-  },
-  "VideoPlayerWithLiveVideoEndscreenChainedVideosRendererQuery": {
-    "doc_id": "38510779275232467",
     "relay_providers": []
   },
   "ViewFormRequestEditableDialogRootQuery": {
