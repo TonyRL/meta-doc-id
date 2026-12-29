@@ -510,6 +510,10 @@
     "doc_id": "28729876439996579",
     "relay_providers": []
   },
+  "CometGroupAnnouncementsRootFeedQuery": {
+    "doc_id": "28017106164654469",
+    "relay_providers": []
+  },
   "CometGroupDiscussionRootSuccessQuery": {
     "doc_id": "29554834170834884",
     "relay_providers": [
@@ -582,14 +586,6 @@
   },
   "CometIXTFacebookXfacBvTriggerRootQuery": {
     "doc_id": "29464493693203984",
-    "relay_providers": []
-  },
-  "CometIdentityBadgeInformationDialogForOwnerBadgeEnabledMutation": {
-    "doc_id": "9803628106342017",
-    "relay_providers": []
-  },
-  "CometIdentityBadgeInformationDialogQuery": {
-    "doc_id": "24632582649673249",
     "relay_providers": []
   },
   "CometInformLabelActions_hideNITMutation": {
@@ -721,7 +717,7 @@
     ]
   },
   "CometMediaViewerPhotoActionsDeleteProductTagMutation": {
-    "doc_id": "28431941139741492",
+    "doc_id": "29853793784246384",
     "relay_providers": []
   },
   "CometMediaViewerPhotoActionsEditMessageMutation": {
@@ -841,6 +837,10 @@
   },
   "CometPollVoterDialogQuery": {
     "doc_id": "40627843173530053",
+    "relay_providers": []
+  },
+  "CometPrivacySelectorEditableQuery": {
+    "doc_id": "30168048606122655",
     "relay_providers": []
   },
   "CometPrivacySelectorPickerContainerQuery": {
@@ -1086,10 +1086,6 @@
   },
   "CometUFIFeedbackReactSubscription": {
     "doc_id": "27230866653191699",
-    "relay_providers": []
-  },
-  "CometUFILinkSharingDisclosureDialogQuery": {
-    "doc_id": "23872774335642324",
     "relay_providers": []
   },
   "CometUFIReactionIconTooltipContentQuery": {
@@ -1368,10 +1364,6 @@
       "relay_provider_comet_ufi_ssr_seo_defer"
     ]
   },
-  "ConstituentBadgeAddressInputDialogQuery": {
-    "doc_id": "9849277081803116",
-    "relay_providers": []
-  },
   "ConversationalSupport2FAChatExperienceQuery": {
     "doc_id": "26004414795821466",
     "relay_providers": []
@@ -1390,10 +1382,6 @@
   },
   "CreateLiveVideoClipDialogMutation": {
     "doc_id": "38190241167287874",
-    "relay_providers": []
-  },
-  "CreateLiveVideoClipDialogQuery": {
-    "doc_id": "27191816967138295",
     "relay_providers": []
   },
   "CrisisCometComposerRootQuery": {
@@ -2016,7 +2004,12 @@
   },
   "FeedComposerCometRootQuery": {
     "doc_id": "41685181737747547",
-    "relay_providers": []
+    "relay_providers": [
+      "CometUGCPublicCreation_showComposerPublicAwarenessTooltip",
+      "CometUnifiedVideoCreation_showPrivacyMerge",
+      "FeedComposerCometRoot_shouldFetchCrosspostMetadata",
+      "ShouldEnableSimplifiedComposerIcons"
+    ]
   },
   "FeedComposerSocialSentenceActivityObjectQuery": {
     "doc_id": "9573667819428829",
@@ -2072,6 +2065,14 @@
   },
   "FundraiserDonateToEndedFundraiserDialogQuery": {
     "doc_id": "29949016074704717",
+    "relay_providers": []
+  },
+  "FundraiserForStoryDeleteMutation": {
+    "doc_id": "27835929802742293",
+    "relay_providers": []
+  },
+  "FundraiserForStoryDonorsListDialogQuery": {
+    "doc_id": "38036391902675516",
     "relay_providers": []
   },
   "FundraiserInviteMutation": {
@@ -3043,10 +3044,6 @@
     "doc_id": "24235005759488308",
     "relay_providers": []
   },
-  "ManageConstituentBadgeDialogMutation": {
-    "doc_id": "9583488668427053",
-    "relay_providers": []
-  },
   "ManageConstituentBadgeDialogQuery": {
     "doc_id": "9985306721499633",
     "relay_providers": []
@@ -3653,10 +3650,6 @@
       "ProfileCometFeaturedHighlightsPortraitAspectRatioGK"
     ]
   },
-  "ProfileCometShareableLinksheetRootQuery": {
-    "doc_id": "28375640195469134",
-    "relay_providers": []
-  },
   "ProfileCometSingleAppCollectionRootQuery": {
     "doc_id": "30770895925833163",
     "relay_providers": [
@@ -4086,6 +4079,18 @@
     "doc_id": "26766329579710968",
     "relay_providers": []
   },
+  "VideoPlayerWatchInlineEndScreenRowQuery": {
+    "doc_id": "28190406173985275",
+    "relay_providers": []
+  },
+  "VideoPlayerWatchInlinePauseScreenRowQuery": {
+    "doc_id": "28290848690599555",
+    "relay_providers": []
+  },
+  "VideoPlayerWithLiveVideoEndscreenChainedVideosRendererQuery": {
+    "doc_id": "38510779275232467",
+    "relay_providers": []
+  },
   "ViewFormRequestEditableDialogRootQuery": {
     "doc_id": "27643012192007552",
     "relay_providers": []
@@ -4157,6 +4162,10 @@
       "WorkCometIsEmployeeGKProvider",
       "relay_provider_comet_ufi_ssr_seo_defer"
     ]
+  },
+  "WebBloksPeoplePickerLoaderQuery": {
+    "doc_id": "25868642679480472",
+    "relay_providers": []
   },
   "WhatsAppCometPagesComposerInterceptionDialogQuery": {
     "doc_id": "9565389540250675",

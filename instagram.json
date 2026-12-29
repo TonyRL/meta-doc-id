@@ -1456,8 +1456,16 @@
     "doc_id": "27942562565350182",
     "relay_providers": []
   },
+  "PolarisTMHWaveTwoEnrollmentNoticeDialogOpenedMutation": {
+    "doc_id": "29653105377707074",
+    "relay_providers": []
+  },
   "PolarisTMHWaveTwoEnrollmentNoticeDialogQuery": {
     "doc_id": "40838675772413342",
+    "relay_providers": []
+  },
+  "PolarisTMHWaveTwoEnrollmentNoticeDialogSavePrivacyChoiceMutation": {
+    "doc_id": "29380129378275895",
     "relay_providers": []
   },
   "PolarisThreadsNavItemWithBadgeQuery": {
