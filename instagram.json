@@ -15,10 +15,6 @@
     "doc_id": "26505028145787463",
     "relay_providers": []
   },
-  "FXAccountsCenterChangePasswordDialogImplWYLIExposureMutation": {
-    "doc_id": "29590138483911166",
-    "relay_providers": []
-  },
   "FXAccountsCenterDataFromPartnersUserGrainConciseVersionChoiceDialogBwPQuery": {
     "doc_id": "26030459509981008",
     "relay_providers": []
@@ -33,14 +29,6 @@
   },
   "FXAccountsCenterPasskeyCreationUpsellRootQuery": {
     "doc_id": "25643182182027168",
-    "relay_providers": []
-  },
-  "FXAccountsCenterPasswordStrengthDialogQuery": {
-    "doc_id": "26407680648857302",
-    "relay_providers": []
-  },
-  "FXAccountsCenterReviewLoginsDialogQuery": {
-    "doc_id": "26261607346861174",
     "relay_providers": []
   },
   "FXAccountsCenterTwoFactorAddOrChangePhoneDialogQuery": {
@@ -61,10 +49,6 @@
   },
   "FXAccountsCenterTwoFactorSelectCountryDialogQuery": {
     "doc_id": "26489051694022296",
-    "relay_providers": []
-  },
-  "FXAccountsCenterTwoFactorStartRootQuery": {
-    "doc_id": "28496391756646675",
     "relay_providers": []
   },
   "FXFetaMigrationMomentNuxDialogQuery": {
@@ -1031,10 +1015,6 @@
     "doc_id": "27598155473139358",
     "relay_providers": []
   },
-  "PolarisLoggedOutMobilePostLandingPageUpsellQuery": {
-    "doc_id": "26437975709202704",
-    "relay_providers": []
-  },
   "PolarisLoggedOutPopularSearchPageQuery": {
     "doc_id": "30322646710665946",
     "relay_providers": []
@@ -1584,14 +1564,6 @@
   },
   "useFXReauthDialogContentQuery": {
     "doc_id": "9838788336159707",
-    "relay_providers": []
-  },
-  "useFXSettingsChangePasswordF3Mutation": {
-    "doc_id": "27494581986886985",
-    "relay_providers": []
-  },
-  "useFXSettingsChangePasswordMutation": {
-    "doc_id": "28266529249655346",
     "relay_providers": []
   },
   "useFXSettingsSendPasswordResetLinkForViewerMutation": {

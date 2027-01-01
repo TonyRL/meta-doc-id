@@ -149,6 +149,14 @@
     "doc_id": "30803037265950633",
     "relay_providers": []
   },
+  "BizInboxAutomationRuleMutation": {
+    "doc_id": "9772939886075022",
+    "relay_providers": []
+  },
+  "BizInboxDisruptionSurveyCardQuery": {
+    "doc_id": "29102827116047017",
+    "relay_providers": []
+  },
   "BizKitAdCenterCustomMetricModalQuery": {
     "doc_id": "29496669679960848",
     "relay_providers": []
@@ -169,12 +177,28 @@
     "doc_id": "9787800071305333",
     "relay_providers": []
   },
+  "BizKitChannelInboxUpsellCardImpressionMutation": {
+    "doc_id": "27204116149178035",
+    "relay_providers": []
+  },
+  "BizKitIGBioSaveMutation": {
+    "doc_id": "9998752700167595",
+    "relay_providers": []
+  },
+  "BizKitIGProfilePicSaveMutation": {
+    "doc_id": "24394858303452945",
+    "relay_providers": []
+  },
   "BizKitPageProfilePictureMutation": {
     "doc_id": "27212463661719958",
     "relay_providers": []
   },
   "BizMarketingMessagingPageOnboardingMutation": {
     "doc_id": "24425059943761011",
+    "relay_providers": []
+  },
+  "BizMsgPlatformBusinessIdInputQuery": {
+    "doc_id": "27982137258080628",
     "relay_providers": []
   },
   "BizWebCometOmniAiMetaOneLearnMoreModalMutation": {
@@ -219,6 +243,42 @@
   },
   "BusinessCometCreatorMarketplaceSavedSearchesTableQuery": {
     "doc_id": "26105851625739810",
+    "relay_providers": []
+  },
+  "BusinessCometPageIGLinkingCancelRequestMutation": {
+    "doc_id": "25067639849507881",
+    "relay_providers": []
+  },
+  "BusinessCometPageIGLinkingMutation": {
+    "doc_id": "40428452693435495",
+    "relay_providers": []
+  },
+  "BusinessCometPageInstagramAdsSliderUpsellModalQuery": {
+    "doc_id": "26910503511874813",
+    "relay_providers": []
+  },
+  "BusinessCometPageInstagramBusinessPortfolioTransparencyDisclosureModalV2Query": {
+    "doc_id": "29533981516214886",
+    "relay_providers": []
+  },
+  "BusinessCometPageInstagramLinkOverrideModalV2_linkOverrideQuery": {
+    "doc_id": "35172766725655133",
+    "relay_providers": []
+  },
+  "BusinessCometPageInstagramOneTapIGSelectionModalQuery": {
+    "doc_id": "26471555422500204",
+    "relay_providers": []
+  },
+  "BusinessCometPageInstagramUnifiedLinkCreationFlowQuery": {
+    "doc_id": "29300324799590794",
+    "relay_providers": []
+  },
+  "BusinessPresenceWABAsSearchSourcePaginatedBPSQuery": {
+    "doc_id": "28893627263665194",
+    "relay_providers": []
+  },
+  "BusinessPresenceWABAsSearchSourceUnifiedBPSQuery": {
+    "doc_id": "28814004121561572",
     "relay_providers": []
   },
   "CAAARLoginFormContentQuery": {
@@ -768,6 +828,10 @@
   },
   "CometMarketplaceJobsComposerRootQuery": {
     "doc_id": "39513638058281913",
+    "relay_providers": []
+  },
+  "CometMarketplaceJobsPostCloseSurveyDialogQuery": {
+    "doc_id": "26467522322938419",
     "relay_providers": []
   },
   "CometMarketplaceListingNoticeSuggestionUserActionMutation": {
@@ -1476,10 +1540,6 @@
     "doc_id": "28676468132028165",
     "relay_providers": []
   },
-  "CreateLiveVideoClipDialogMutation": {
-    "doc_id": "38190241167287874",
-    "relay_providers": []
-  },
   "CreateLiveVideoClipDialogQuery": {
     "doc_id": "27191816967138295",
     "relay_providers": []
@@ -1572,6 +1632,18 @@
   },
   "EventsGeminiEnhancedInviteDialogQuery": {
     "doc_id": "29859714777052359",
+    "relay_providers": []
+  },
+  "FBACreateSavedResponseMutation": {
+    "doc_id": "24385575524448105",
+    "relay_providers": []
+  },
+  "FBADeleteSavedResponseMutation": {
+    "doc_id": "24013970128239034",
+    "relay_providers": []
+  },
+  "FBAEditSavedResponseMutation": {
+    "doc_id": "24055637460767448",
     "relay_providers": []
   },
   "FBAnswersCometRootQuery": {
@@ -3192,6 +3264,10 @@
     "doc_id": "29255706550789722",
     "relay_providers": []
   },
+  "MarketplaceJobsEstimatedWageDialogQuery": {
+    "doc_id": "24336746752602856",
+    "relay_providers": []
+  },
   "MarketplaceMessageSellerDialogQuery": {
     "doc_id": "27241698915422485",
     "relay_providers": []
@@ -3368,6 +3444,18 @@
   },
   "PagesCometUnownedSinglePageRootQuery": {
     "doc_id": "27481768748139366",
+    "relay_providers": []
+  },
+  "PagesCreateSavedResponseMutation": {
+    "doc_id": "28003521659243820",
+    "relay_providers": []
+  },
+  "PagesDeleteSavedResponseMutation": {
+    "doc_id": "24022759447321022",
+    "relay_providers": []
+  },
+  "PagesEditSavedResponseMutation": {
+    "doc_id": "27212134025135167",
     "relay_providers": []
   },
   "PagesOffsiteDonateCTAWebsiteBodyURLVerificationQuery": {
@@ -4292,6 +4380,10 @@
     "doc_id": "25868642679480472",
     "relay_providers": []
   },
+  "WhatsAppBizxPlatformPhoneProfileContainer_useEvaluateBusinessCreationCaptchaQuery": {
+    "doc_id": "39790795360535992",
+    "relay_providers": []
+  },
   "WhatsAppCometPagesComposerInterceptionDialogQuery": {
     "doc_id": "9565389540250675",
     "relay_providers": []
@@ -4456,6 +4548,10 @@
     "doc_id": "29668803739402261",
     "relay_providers": []
   },
+  "useBizInboxNotRespondedAutomationQuery": {
+    "doc_id": "9895226710516302",
+    "relay_providers": []
+  },
   "useBizInboxWECSendRichMessageMutation": {
     "doc_id": "9918575478255598",
     "relay_providers": []
@@ -4490,6 +4586,26 @@
   },
   "useCIXNextScreenMutation": {
     "doc_id": "29631119266581853",
+    "relay_providers": []
+  },
+  "useCheckIfPhoneNumberNeedsVerificationQuery": {
+    "doc_id": "24396383273281372",
+    "relay_providers": []
+  },
+  "useCheckMetaBusinessRestrictionsLazyLoadQuery": {
+    "doc_id": "23903269282630861",
+    "relay_providers": []
+  },
+  "useCheckPhoneNumberEligibilityQuery": {
+    "doc_id": "26622387894092332",
+    "relay_providers": []
+  },
+  "useCheckWhatsAppPhoneNumberCoexistenceEligibilityQuery": {
+    "doc_id": "30114934104759303",
+    "relay_providers": []
+  },
+  "useCoexSendQRCodeMessageQuery": {
+    "doc_id": "30344819571783726",
     "relay_providers": []
   },
   "useCometAIHTSAsyncResponseLiveQueryPollQuery": {
@@ -4586,6 +4702,10 @@
     "doc_id": "30073389588942699",
     "relay_providers": []
   },
+  "useCometMarketplaceJobsSeekerConsentMutation": {
+    "doc_id": "24103766359264942",
+    "relay_providers": []
+  },
   "useCometMarketplaceListingDeleteMutation": {
     "doc_id": "9775787279133715",
     "relay_providers": []
@@ -4616,6 +4736,10 @@
   },
   "useCometMarketplaceUnsaveAsStoryMutation": {
     "doc_id": "24145675458439589",
+    "relay_providers": []
+  },
+  "useCometMarketplaceUpdateQuantityMutation": {
+    "doc_id": "8991675617600730",
     "relay_providers": []
   },
   "useCometMarketplaceUpdateSavedSearchViewTimeMutation": {
@@ -4796,6 +4920,10 @@
     "doc_id": "26960647576878710",
     "relay_providers": []
   },
+  "useCreateChildWabaForOnboardingMutation": {
+    "doc_id": "28610420571896598",
+    "relay_providers": []
+  },
   "useCreateHTSChatThreadMutation": {
     "doc_id": "29100609636203603",
     "relay_providers": []
@@ -4806,6 +4934,18 @@
   },
   "useCreatePasskeyMutation": {
     "doc_id": "27966248733060308",
+    "relay_providers": []
+  },
+  "useCreateWhatsAppBusinessAPIAccountMutation_CreateWhatsAppBusinessAPIAccountMutation": {
+    "doc_id": "39441857415457986",
+    "relay_providers": []
+  },
+  "useCreateWhatsAppBusinessAPIPhoneNumberMutation_CreateWhatsappBusinessPhoneNumberMutation": {
+    "doc_id": "27695459586814618",
+    "relay_providers": []
+  },
+  "useCreateWhatsAppBusinessPublicTestPhoneNumberMutation": {
+    "doc_id": "27774453272246620",
     "relay_providers": []
   },
   "useECPCheckoutSetupMutation": {
@@ -5038,6 +5178,10 @@
   },
   "useGFIStarsVideoTickerSubscription": {
     "doc_id": "30169364665982391",
+    "relay_providers": []
+  },
+  "useGetPhoneNumbersUnderWabaLazyLoadQuery": {
+    "doc_id": "9383859391716235",
     "relay_providers": []
   },
   "useGroupAddMembersMutation": {
@@ -5312,6 +5456,10 @@
     "doc_id": "30568280579452205",
     "relay_providers": []
   },
+  "useLinkWhatsAppPhoneNumberToPageMutation": {
+    "doc_id": "51624386963829380",
+    "relay_providers": []
+  },
   "useLiveCostreamerTagSubscription": {
     "doc_id": "27160684710259757",
     "relay_providers": []
@@ -5458,6 +5606,10 @@
     "doc_id": "23863838296579425",
     "relay_providers": []
   },
+  "useRequestWhatsAppBusinessPhoneVerificationCodeMutation_RequestWhatsAppBusinessPhoneVerificationCodeMutation": {
+    "doc_id": "23906257382304263",
+    "relay_providers": []
+  },
   "useRollcallContributionsXMAActionHandlerQuery": {
     "doc_id": "24366328376336078",
     "relay_providers": []
@@ -5476,6 +5628,10 @@
   },
   "useSendConfirmationCodeMutation": {
     "doc_id": "37987747634173455",
+    "relay_providers": []
+  },
+  "useSignWhatsAppBusinessToSesMutation": {
+    "doc_id": "9667161560045707",
     "relay_providers": []
   },
   "useSubmitSurveyEventMutation": {
@@ -5534,6 +5690,10 @@
     "doc_id": "9640324582727287",
     "relay_providers": []
   },
+  "useUpdateMetaBusinessAccountMutation_MetaBusinessAccountMutation": {
+    "doc_id": "24129681633295981",
+    "relay_providers": []
+  },
   "useUserFollowMutation": {
     "doc_id": "9671857836183157",
     "relay_providers": []
@@ -5546,8 +5706,56 @@
     "doc_id": "24020650757539180",
     "relay_providers": []
   },
+  "useValidateWhatsAppBusinessDisplayNameQuery": {
+    "doc_id": "24155306257409661",
+    "relay_providers": []
+  },
+  "useVerifyWhatsAppBusinessInfoQuery": {
+    "doc_id": "9291705997600742",
+    "relay_providers": []
+  },
+  "useVerifyWhatsAppBusinessPhoneVerificationCodeMutation_VerifyWhatsAppBusinessPhoneVerificationCodeMutation": {
+    "doc_id": "9539580379501296",
+    "relay_providers": []
+  },
   "useVideoPlayerWatchAndScrollControlNUXQuery": {
     "doc_id": "29450006731309811",
+    "relay_providers": []
+  },
+  "useWhatsAppBizxPlatformGetBusinessInformationQuery": {
+    "doc_id": "29097933203167744",
+    "relay_providers": []
+  },
+  "useWhatsAppBusinessCoexAuthEventStreamSubscription": {
+    "doc_id": "26495500273419798",
+    "relay_providers": []
+  },
+  "useWhatsAppBusinessCreationCaptchaChallengeValidationMutation": {
+    "doc_id": "27640233805647215",
+    "relay_providers": []
+  },
+  "useWhatsAppBusinessDisplayNamePreCheckMutation": {
+    "doc_id": "28194809416878061",
+    "relay_providers": []
+  },
+  "useWhatsAppBusinessGKCheckPromiseQuery": {
+    "doc_id": "9815285718562649",
+    "relay_providers": []
+  },
+  "useWhatsAppBusinessPhoneNumberPreOnboardingCheckQuery": {
+    "doc_id": "23911440141785946",
+    "relay_providers": []
+  },
+  "useWhatsAppBusinessRegistrationStatusQuery_WhatsAppBusinessRegistrationStatusQuery": {
+    "doc_id": "26055516050766552",
+    "relay_providers": []
+  },
+  "useWhatsAppBusinessVirtualNumberCreationMutation_PhoneProfileCreationMutation": {
+    "doc_id": "30579457621638005",
+    "relay_providers": []
+  },
+  "useWhatsAppCoexistenceGenerateAuthChallengeMutation_WhatsAppCoexistenceGenerateAuthChallengeMutation": {
+    "doc_id": "28901594479494237",
     "relay_providers": []
   },
   "withSearchCometTypeaheadSERPWarmCallDecoratorQuery": {
